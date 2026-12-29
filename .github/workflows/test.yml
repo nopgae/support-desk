@@ -20,7 +20,9 @@ jobs:
       - run: npm run typecheck
       - run: npm run build
       - run: npm test
-      # 채점기 시험, 정답과 문서 비교, 저장된 기록에서 113/120 다시 계산
-      - run: node --test eval/sealed1/test.ts eval/sealed2/test.ts
+      # 채점기 시험, 정답과 문서 비교, 저장된 기록에서 109/120(3판)과 113/120(2판) 다시 계산
+      - run: node --test eval/sealed1/test.ts eval/sealed2/test.ts eval/sealed3/test.ts
       - run: node eval/sealed2/verify.ts
+      - run: node eval/sealed3/verify.ts
+      - run: node eval/sealed3/summary.ts 9853221 | diff - eval/sealed3/runs/summary-9853221.txt
       - run: node eval/sealed2/summary.ts 5784dad | diff - eval/sealed2/runs/summary-5784dad.txt

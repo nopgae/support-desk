@@ -12,7 +12,7 @@ export type Stage = (typeof STAGES)[number];
 export type Row = { name: string; note?: string } & Record<Stage, Tally>;
 export type RunView = { label: Stage; rep: number; problems: string[]; turns: RunLog["turns"]; verdict?: Verdict };
 export type CaseView = { id: string; group: Case["group"]; split: ReturnType<typeof splitOf>; say: string; want: string; runs: RunView[] };
-/** 고치는 쪽에 알리지 않고 만든 새 문제를 세 번씩 돌린 결과(eval/sealed1, eval/sealed2) */
+/** 고치는 쪽에 알리지 않고 만든 새 문제를 세 번씩 돌린 결과(eval/sealed1~3) */
 export type Sealed = { title: string; runs: string; questions: string; kinds: { name: string; runs: Tally; questions: Tally }[] };
 export type Report = {
   sealed: Sealed[];
@@ -50,7 +50,7 @@ export function report(): Report {
     return { name, ...byStage(count) };
   };
   return {
-    sealed: [sealed("v2에게 물은 새 문제 40개", "sealed2/runs/summary-5784dad.txt"), sealed("v1에게 물은 새 문제 30개", "sealed1/runs/summary-cfaa9d9.txt")],
+    sealed: [sealed("v3에게 물은 새 문제 40개", "sealed3/runs/summary-9853221.txt"), sealed("v2에게 물은 새 문제 40개", "sealed2/runs/summary-5784dad.txt"), sealed("v1에게 물은 새 문제 30개", "sealed1/runs/summary-cfaa9d9.txt")],
     rows: [
       row("고칠 때 본 문제", (r) => r.split === "dev", "28문제"),
       row("남겨 둔 문제", (r) => r.split === "heldout", "12문제. 1차를 고칠 때까지 결과를 보지 않음. 2차부터는 이미 본 문제"),

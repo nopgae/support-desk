@@ -106,11 +106,11 @@ if (import.meta.main) {
   const dir = process.argv[2];
   if (!dir) throw new Error("실행 폴더를 적어 주세요. 예: node score.ts runs/<커밋>");
   const rows = CASES.flatMap((c) => readdirSync(dir).filter((f) => f.startsWith(`${c.id}.`)).sort().map((f) => ({ c, log: JSON.parse(readFileSync(join(dir, f), "utf8")) as RunLog }))).map(({ c, log }) => ({ c, log, problems: check(c, log) }));
-  const line = (name: string, r: typeof rows): void => console.log(`${name} 코드 통과 ${r.filter((x) => !x.problems.length).length}/${r.length}, 그중 손 확인 필요 ${r.filter((x) => !x.problems.length && x.c.hand).length}`);
+  const line = (name: string, r: typeof rows): void => console.log(`${name} 코드 통과 ${r.filter((x) => !x.problems.length).length}/${r.length}, 그중 Claude가 읽고 채점할 것 ${r.filter((x) => !x.problems.length && x.c.hand).length}`);
   line("전체", rows);
   for (const kind of new Set(CASES.map((c) => c.kind))) line(`  ${kind}`, rows.filter((r) => r.c.kind === kind));
   if (rows.length % CASES.length) console.log(`주의: 실행 ${rows.length}개가 문제 ${CASES.length}개의 배수가 아님`);
   for (const { c, log } of rows) if (unseen(c, log).length) console.log(`참고 ${c.id}.${log.rep} 도구 결과에 없던 문서 ${unseen(c, log).join(", ")}`);
   for (const { c, log, problems } of rows) if (problems.length) console.log(`틀림 ${c.id}.${log.rep} ${problems.join(" / ")}`);
-  for (const { c, log, problems } of rows) if (!problems.length && c.hand) console.log(`손으로 ${c.id}.${log.rep} ${c.hand}`);
+  for (const { c, log, problems } of rows) if (!problems.length && c.hand) console.log(`Claude가 읽고 채점 ${c.id}.${log.rep} ${c.hand}`);
 }

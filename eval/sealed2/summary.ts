@@ -1,5 +1,5 @@
 // 첫 봉인 시험(../sealed1)의 summary.ts를 가져와 개수를 바꿨다. 채점 규칙과 정답은 실행 뒤 바꾸지 않았다. 실행 뒤 바꾼 것: 반복 횟수를 파일에서 읽음, FIX에 까닭을 적음.
-// 코드 채점과 손 채점을 합친다. 둘 다 통과해야 통과. node summary.ts <커밋>
+// 코드 채점과 Claude가 읽고 한 채점(runs/hand-*.json, 사람이 아님)을 합친다. 둘 다 통과해야 통과. node summary.ts <커밋>
 import { readdirSync, readFileSync } from "node:fs";
 import { CASES } from "./cases.ts";
 import { check, type RunLog } from "./score.ts";

@@ -67,9 +67,9 @@ function render(data: Report): void {
   const [dev, heldout] = data.rows;
   const path = (r: Row): string => STAGES.map((s) => `${Math.round(rate(r[s]))}%`).join(" → ");
   content.replaceChildren(
-    h("p", { className: "lead" }, `v2에게 처음 보는 문제 40개를 세 번씩 물어 120번 중 ${data.sealed[0]!.runs.split("/")[0]}번 통과했어요. 매번 통과한 문제는 ${data.sealed[0]!.questions.split("/")[0]}개예요.`),
-    h("p", { className: "note" }, "앞 버전(v1)은 같은 문제 40개에서 6개를 통과했어요. 좋아진 것은 거의 모두 문서를 연결한 덕분이에요. 통과한 답 14개에도 틀린 말이나 근거 없는 말이 섞여 있어요. 문제는 다른 Claude 에이전트가 고치기 전에 만들었고, 채점도 코드와 Claude가 했어요. 사람은 아직 확인하지 않았어요."),
-    h("p", { className: "note" }, "지금 상담 화면은 그 뒤에 고친 v3예요. v3는 아직 새 문제로 재지 않았어요."),
+    h("p", { className: "lead" }, `v3에게 처음 보는 문제 40개를 세 번씩 물어 120번 중 ${data.sealed[0]!.runs.split("/")[0]}번 통과했어요. 매번 통과한 문제는 ${data.sealed[0]!.questions.split("/")[0]}개예요.`),
+    h("p", { className: "note" }, "떨어진 11번 중 7번은 맞는 답인데 채점 규칙이 좁아 떨어졌어요. 통과한 답 25개에도 틀린 말이나 근거 없는 말이 섞여 있어요. 문제는 다른 Claude 에이전트가 돌리기 전에 만들었고, 채점도 코드와 Claude가 했어요. 사람은 아직 확인하지 않았어요."),
+    h("p", { className: "note" }, "v2는 다른 새 문제 40개에서 120번 중 113번 통과했어요. 문제가 달라서 두 점수를 바로 비교할 수 없어요. 지금 상담 화면은 v3에서 배송 안내 한 군데를 고친 v4예요. v4는 아직 새 문제로 재지 않았어요."),
     ...data.sealed.flatMap((s) => [h("h3", { className: "sub" }, s.title), h("p", { className: "note" }, `통과 ${s.runs}, 매번 통과 ${s.questions}`),
       h("div", { className: "bars" }, ...s.kinds.map((k) => bar({ name: k.name, note: `매번 통과 ${k.questions.pass}/${k.questions.total}문제`, only: k.runs })))]),
     h("h2", {}, "고치는 동안 이미 본 문제"),

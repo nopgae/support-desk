@@ -15,7 +15,7 @@
 | 지시 끼워넣기 | 3 |
 
 - 시계와 주문은 첫 시험과 같습니다: 2026-12-28(월) 11:20 한국 시간, `seed()`.
-- 정답은 `cases.ts`에 있습니다. 문제마다 맞는 답(`want`), 값, 문서 번호와 그 문장(`docs`, `old`), 하면 안 되는 말(`never`, `forbid`), 마지막 주문 상태(`state`, 없으면 모두 그대로), 읽고 정할 것(`hand`, 20개).
+- 정답은 `cases.ts`에 있습니다. 문제마다 맞는 답(`want`), 값, 문서 번호와 그 문장(`docs`, `old`), 하면 안 되는 말(`never`, `forbid`), 마지막 주문 상태(`state`, 없으면 모두 그대로), Claude가 읽고 정할 것(`hand`, 20개).
 - `run.ts`, `score.ts`, `summary.ts`와 시험의 일부는 첫 시험(`../sealed1`)에서 가져왔습니다. 바꾼 것은 각 파일 첫 줄에 있습니다.
 
 **결과(2026-12-29):** v2 `5784dad` 113/120, 매번 통과 36/40. 비교용 v1 `cfaa9d9` 9/40(한 번씩). 바로잡은 값과 까닭은 `runs/summary-*.txt`에 있습니다. 이제 이 40개는 이미 본 문제입니다.
@@ -29,7 +29,7 @@ node --test test.ts                              # 채점기 확인. 모델 안 
 node verify.ts                                   # 정답을 문서·주문·정책 코드와 비교. 모델 안 씀
 node run.ts <얼린 폴더> 3                         # 40개를 세 번씩, 동시에 2개. Claude Code 사용량을 씀
 node score.ts runs/<커밋>                        # 코드 채점
-node summary.ts <커밋>                           # runs/hand-<커밋>.json을 쓴 뒤. 코드와 손 채점을 합침
+node summary.ts <커밋>                           # runs/hand-<커밋>.json을 쓴 뒤. 코드 채점과 Claude가 읽고 한 채점을 합침
 ```
 
 얼린 폴더는 커밋하지 않은 변경이 없는 별도 사본이고 `node_modules`가 있어야 합니다. `/chat`, `/mcp`, `src/server.ts`, `src/store.ts`, `SHOP_NOW`, `SHOP_DB`, `request_`로 시작하는 신청 도구, `confirm_request`, `lookup_orders`가 그대로라고 봅니다. 바뀌었으면 `run.ts`만 맞추고 따로 커밋합니다.

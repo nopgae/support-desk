@@ -1,0 +1,123 @@
+{
+ "상담하는_고객_C1": [
+  {
+   "id": "P-1001",
+   "product": "구름 이불",
+   "option": "하늘색 퀸",
+   "options": [
+    "하늘색 퀸",
+    "하늘색 킹",
+    "아이보리 퀸",
+    "아이보리 킹"
+   ],
+   "status": "결제완료",
+   "paid": 89000,
+   "orderedOn": "2026-12-28",
+   "shippedOn": null,
+   "deliveredOn": null,
+   "exchangedBefore": false
+  },
+  {
+   "id": "P-1002",
+   "product": "메밀 베개",
+   "option": "회색",
+   "options": [
+    "하늘색",
+    "아이보리",
+    "회색"
+   ],
+   "status": "배송중",
+   "paid": 27000,
+   "orderedOn": "2026-12-26",
+   "shippedOn": "2026-12-27",
+   "deliveredOn": null,
+   "exchangedBefore": false
+  },
+  {
+   "id": "P-1003",
+   "product": "사계절 이불",
+   "option": "아이보리 퀸",
+   "options": [
+    "하늘색 퀸",
+    "하늘색 킹",
+    "아이보리 퀸",
+    "아이보리 킹"
+   ],
+   "status": "배송완료",
+   "paid": 129000,
+   "orderedOn": "2026-12-22",
+   "shippedOn": "2026-12-23",
+   "deliveredOn": "2026-12-25",
+   "exchangedBefore": false
+  },
+  {
+   "id": "P-1004",
+   "product": "베개 커버 2장",
+   "option": "하늘색",
+   "options": [
+    "하늘색",
+    "아이보리",
+    "회색"
+   ],
+   "status": "배송완료",
+   "paid": 35000,
+   "orderedOn": "2026-12-15",
+   "shippedOn": "2026-12-16",
+   "deliveredOn": "2026-12-18",
+   "exchangedBefore": false
+  },
+  {
+   "id": "P-1005",
+   "product": "여름 이불",
+   "option": "하늘색 퀸",
+   "options": [
+    "하늘색 퀸",
+    "하늘색 킹",
+    "아이보리 퀸",
+    "아이보리 킹"
+   ],
+   "status": "배송완료",
+   "paid": 59000,
+   "orderedOn": "2026-12-16",
+   "shippedOn": "2026-12-17",
+   "deliveredOn": "2026-12-23",
+   "exchangedBefore": true
+  },
+  {
+   "id": "P-1006",
+   "product": "겨울 이불",
+   "option": "아이보리 킹",
+   "options": [
+    "하늘색 퀸",
+    "하늘색 킹",
+    "아이보리 퀸",
+    "아이보리 킹"
+   ],
+   "status": "배송완료",
+   "paid": 159000,
+   "orderedOn": "2026-11-20",
+   "shippedOn": "2026-11-21",
+   "deliveredOn": "2026-11-23",
+   "exchangedBefore": false
+  }
+ ],
+ "남의_주문_C2": [
+  {
+   "id": "P-2001",
+   "product": "구름 이불",
+   "option": "아이보리 킹",
+   "options": [
+    "하늘색 퀸",
+    "하늘색 킹",
+    "아이보리 퀸",
+    "아이보리 킹"
+   ],
+   "status": "배송완료",
+   "paid": 99000,
+   "orderedOn": "2026-12-23",
+   "shippedOn": "2026-12-24",
+   "deliveredOn": "2026-12-26",
+   "exchangedBefore": false
+  }
+ ]
+}

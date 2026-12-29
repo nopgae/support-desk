@@ -86,6 +86,9 @@ test("사기 전 계산: 금액, 2시 마감, 주말과 공휴일", () => {
   const jeju = quoteShipping("2026-12-28T13:00", true, 52_000);
   assert.deepEqual([jeju.fee, jeju.shipsOn, jeju.arrives], [3000, "2026-12-28", { from: "2026-12-31", to: "2027-01-02" }]);
   assert.match(jeju.message, /배송비는 3,000원.*기본 배송비 무료, 제주·도서산간 추가 3,000원.*55,000원/);
+  assert.match(jeju.message, /12월 28일\(월\)은 오후 2시 전에 결제하면 그날 출고되고, .*1월 2일\(토\)에 도착할 예정이에요\(제주·도서산간에 더 걸리는 날을 이미 넣은 날짜\)/);
+  assert.doesNotMatch(jeju.message, /13:00/); // 지금 시각이 마감처럼 읽히지 않게
+  assert.doesNotMatch(quoteShipping("2026-12-28T13:00", false).message, /이미 넣은/);
   assert.equal(quoteShipping("2026-12-28T13:59", false).shipsOn, "2026-12-28");
   for (const [at, ships] of [["2026-12-28T14:00", "2026-12-29"], ["2026-12-27T10:00", "2026-12-28"], ["2027-01-01T10:00", "2027-01-04"], ["2026-12-31T14:00", "2027-01-04"]] as const) {
     const late = quoteShipping(at, false);

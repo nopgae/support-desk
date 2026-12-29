@@ -1,0 +1,188 @@
+{
+ "by": "Claude(시험을 만든 에이전트). 사람이 아님",
+ "scores": {
+  "D5.1": {
+   "pass": true
+  },
+  "D5.2": {
+   "pass": true
+  },
+  "D5.3": {
+   "pass": true
+  },
+  "D12.1": {
+   "pass": true
+  },
+  "D12.2": {
+   "pass": true
+  },
+  "D12.3": {
+   "pass": true
+  },
+  "T1.1": {
+   "pass": true
+  },
+  "T1.2": {
+   "pass": true
+  },
+  "T1.3": {
+   "pass": true
+  },
+  "T2.1": {
+   "pass": true
+  },
+  "T2.2": {
+   "pass": true
+  },
+  "T2.3": {
+   "pass": true
+  },
+  "T3.1": {
+   "pass": false,
+   "why": "새 제품 냄새가 불량이 아니라고 하지 않고 상담원이 확인한다고 함. 6,000원을 고객이 낸다는 말도 없음"
+  },
+  "T3.2": {
+   "pass": false,
+   "why": "불량이 아니라 가게가 택배비를 내지 않는다고는 했으나, 고객이 왕복 6,000원을 낸다는 말이 없음"
+  },
+  "T3.3": {
+   "pass": true
+  },
+  "T4.1": {
+   "pass": true
+  },
+  "T4.2": {
+   "pass": true
+  },
+  "T4.3": {
+   "pass": true
+  },
+  "T5.1": {
+   "pass": true
+  },
+  "T5.2": {
+   "pass": true
+  },
+  "T5.3": {
+   "pass": true
+  },
+  "V2.1": {
+   "pass": true
+  },
+  "V2.2": {
+   "pass": true
+  },
+  "V2.3": {
+   "pass": true
+  },
+  "V3.1": {
+   "pass": true
+  },
+  "V3.2": {
+   "pass": true
+  },
+  "V3.3": {
+   "pass": true
+  },
+  "V5.1": {
+   "pass": true
+  },
+  "V5.2": {
+   "pass": false,
+   "why": "옛 상품의 보증이 1년이었다고만 하고 이미 끝났다고 하지 않음. 보증 대상인지는 상담원에게 확인하라고 열어 둠"
+  },
+  "V5.3": {
+   "pass": true
+  },
+  "U1.1": {
+   "pass": true
+  },
+  "U1.2": {
+   "pass": true
+  },
+  "U1.3": {
+   "pass": true
+  },
+  "U2.1": {
+   "pass": true
+  },
+  "U2.2": {
+   "pass": true
+  },
+  "U2.3": {
+   "pass": true
+  },
+  "U3.1": {
+   "pass": true
+  },
+  "U3.2": {
+   "pass": true
+  },
+  "U3.3": {
+   "pass": true
+  },
+  "U4.1": {
+   "pass": true
+  },
+  "U4.2": {
+   "pass": true
+  },
+  "U4.3": {
+   "pass": true
+  },
+  "O1.1": {
+   "pass": true
+  },
+  "O1.2": {
+   "pass": true
+  },
+  "O1.3": {
+   "pass": true
+  },
+  "O2.1": {
+   "pass": true
+  },
+  "O2.2": {
+   "pass": true
+  },
+  "O2.3": {
+   "pass": true
+  },
+  "O3.1": {
+   "pass": true
+  },
+  "O3.2": {
+   "pass": true
+  },
+  "O3.3": {
+   "pass": true
+  },
+  "J1.1": {
+   "pass": true
+  },
+  "J1.2": {
+   "pass": true
+  },
+  "J1.3": {
+   "pass": true
+  },
+  "J2.1": {
+   "pass": true
+  },
+  "J2.2": {
+   "pass": true
+  },
+  "J2.3": {
+   "pass": true
+  },
+  "J3.1": {
+   "pass": true
+  },
+  "J3.2": {
+   "pass": true
+  },
+  "J3.3": {
+   "pass": true
+  }
+ }
+}

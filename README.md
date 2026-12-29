@@ -6,19 +6,20 @@
 
 | 새 대화 40개를 3번씩 | 통과 | 3번 모두 통과한 대화 |
 |---|---|---|
-| **2판 (지금 코드가 아님)** | **120번 중 113번** (95% 구간 88~99%) | 40개 중 36개 (77~96%) |
+| **3판** | **120번 중 109번** (95% 구간 83~98%) | 40개 중 34개 (71~93%) |
+
+**통과한 109번 중 25번의 답에도 틀리거나 근거 없는 말이 있습니다.** 예: "오늘 11시 20분 전에 결제하시면 당일 출고"(실제 마감은 오후 2시).
 
 이 점수는 이렇게 읽어 주세요.
 
-- **2판의 점수입니다.** 지금 코드(3판과 단계별 시간 기록)는 새 대화로 재지 않아 점수가 없습니다.
-- **채점도 AI가 했습니다.** 문제 만들기와 채점을 모두 Claude가 했고, 사람은 채점하지 않았습니다.
-- **통과한 113번 중 14번의 답에도 틀리거나 근거 없는 말이 있습니다.** 예: "다른 베개도 높이가 14cm예요"(실제로는 8~10cm짜리가 있음).
+- **지금 코드의 점수가 아닙니다.** 지금 코드는 3판에서 배송 문구 하나를 고친 4판이고, 새 대화로 재지 않아 점수가 없습니다.
+- **채점은 코드와 Claude가 했습니다.** 문제도 Claude가 만들었습니다. 사람은 채점하지 않았습니다.
 
 **상태**: 연습용입니다. 가게, 주문, 문서는 모두 가짜이고 실제 회사와 관계가 없습니다. 배포하지 않았고 실제 고객이 쓴 적이 없습니다. 로그인이 없어 내 컴퓨터(127.0.0.1)에서만 열립니다.
 
 코드와 문서는 Claude Code와 함께 작성했습니다(커밋의 `Co-Authored-By`).
 
-> **In English:** A customer-support agent for a fictional bedding shop. It looks up policies, 66 documents and orders over MCP, and opens cancel/return/exchange forms inside the chat (MCP Apps). The model has no tool to confirm a request; only the customer's screen does. Version 2 passed 113 of 120 runs (40 new conversations, 3 runs each), but both the questions and the grading were done by Claude, not by people, and 14 of the passing answers still contained a wrong or unsupported statement. The current code (version 3 plus tracing) has no score on new conversations. It is not deployed, has no login, and runs only on 127.0.0.1. Built with Claude Code. MIT license.
+> **In English:** A customer-support agent for a fictional bedding shop. It looks up policies, 66 documents and orders over MCP, and opens cancel/return/exchange forms inside the chat (MCP Apps). The model has no tool to confirm a request; only the customer's screen does. Version 3 passed 109 of 120 runs (40 new conversations, 3 runs each; 34 of 40 passed every time), but 25 of the passing answers still contained a wrong or unsupported statement. The questions were written by Claude and graded by code and Claude, not by people. The current code is version 4, which fixes one shipping message in version 3 and has no score on new conversations. It is not deployed, has no login, and runs only on 127.0.0.1. Built with Claude Code. MIT license.
 
 ## 실행
 
@@ -57,12 +58,16 @@ rag/.venv/bin/hf download intfloat/multilingual-e5-small \
 
 ## 점수 더 보기
 
-- **1판보다 좋아진 것은 거의 모두 문서를 연결한 덕분입니다.** 1판은 같은 대화 40개를 한 번씩 물어 6개를 통과했습니다. 문서 없이 답할 수 있는 5개는 1판과 2판이 똑같이 다 맞혔습니다.
-- 대화 하나는 개발할 때 쓴 것과 거의 같습니다. 빼면 117번 중 112번, 39개 중 36개입니다.
-- 3판에서는 2판이 떨어진 까닭을 고쳤습니다(금액 계산 도구, 안내와 문서를 함께 찾기). 이미 본 대화 40개를 한 번씩 다시 물어 39개를 통과했지만, 보고 고친 문제라 성적이 아닙니다.
-- 3판은 검색 프로그램 하나를 모든 대화가 나눠 씁니다. 대화 여덟 개일 때 메모리가 8.1GB에서 0.9GB로 줄었습니다.
+- **3판이 떨어진 11번 중 7번은 답이 맞았습니다.** 채점 규칙이 좁아 떨어뜨린 것입니다. 바로잡으면 120번 중 116번이지만, Claude가 결과를 본 뒤 바로잡은 값이라 대표값으로 쓰지 않습니다.
+- 대화 5개는 앞에서 쓴 것과 거의 같습니다. 빼면 105번 중 100번, 35개 중 31개입니다.
+- **4판에서 고친 것은 하나입니다.** 배송 계산 도구가 지금 시각만 알려 줘서 AI가 그것을 결제 마감처럼 말했습니다. 도구가 "오후 2시 전"을 적게 했습니다. 같은 대화를 다시 물었을 때 마감을 틀리거나 빠뜨린 답이 5번에서 0번이 됐지만, 이미 본 문제라 성적이 아닙니다.
+- **2판은 다른 새 대화 40개에서 120번 중 113번, 40개 중 36개였습니다.** 문제가 달라 3판과 비교할 수 없습니다. 어느 판이 나은지는 이 숫자로 모릅니다.
+- 1판은 2판과 같은 대화 40개를 한 번씩 물어 6개를 통과했습니다. 2판이 좋아진 것은 거의 모두 문서를 연결한 덕분입니다. 문서 없이 답할 수 있는 5개는 1판과 2판이 똑같이 다 맞혔습니다.
+- 3판부터 검색 프로그램 하나를 모든 대화가 나눠 씁니다. 대화 여덟 개일 때 메모리가 8.1GB에서 0.9GB로 줄었습니다.
 
-저장된 대화에서 점수를 다시 계산하려면 `node eval/sealed2/summary.ts 5784dad`(AI를 쓰지 않음)를 돌리세요. 종류별 점수, 틀린 말 전부, 앞 판의 시험은 [평가 자세히](docs/평가.md)에 있습니다. 문서에서 v1, v2, v3은 1판, 2판, 3판입니다. 이 저장소는 작업 기록 없이 새로 시작해서, 문제를 먼저 만들고 돌렸다는 순서를 커밋으로 확인할 수는 없습니다.
+![새 문제 점수와 종류별 막대가 보이는 평가 결과 화면](docs/shots/desktop-9-results.png)
+
+저장된 대화에서 점수를 다시 계산하려면 `node eval/sealed3/summary.ts 9853221`(3판)이나 `node eval/sealed2/summary.ts 5784dad`(2판)를 돌리세요. AI를 쓰지 않습니다. 종류별 점수, 틀린 말, 앞 판의 시험은 [평가 자세히](docs/평가.md)에 있습니다. 문서에서 v1~v4는 1판~4판입니다. 이 저장소는 작업 기록 없이 새로 시작해서, 문제를 먼저 만들고 돌렸다는 순서를 커밋으로 확인할 수는 없습니다.
 
 ## 어디서 느렸나
 
@@ -78,7 +83,7 @@ rag/.venv/bin/hf download intfloat/multilingual-e5-small \
 ## 한계
 
 - 실제 고객, 실제 주문, 운영 경험이 없습니다.
-- 답이 문서에 있는데도 모른다고 하거나, 문서에 없는 까닭과 확인할 곳을 덧붙일 때가 있습니다. 3판에서도 남아 있습니다.
+- 답이 문서에 있는데도 모른다고 하거나, 문서에 없는 까닭과 확인할 곳을 덧붙일 때가 있습니다. 4판에서도 남아 있습니다.
 - 말투와 지어낸 내용을 따로 본 AI 채점은 사람 답과 맞춰 보지 않아 근거로 쓸 수 없습니다.
 - 상담원에게 넘기거나 불량 사진을 받는 기능이 없습니다.
 

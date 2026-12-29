@@ -125,11 +125,12 @@ export function quoteShipping(payAt: string, remote: boolean, amount?: number): 
   const fee = amount === undefined ? null : shippingFee(amount, remote);
   const base = (amount ?? 0) >= 50_000 ? "5만 원 이상이라 기본 배송비 무료" : "기본 배송비 3,000원";
   const [min, max] = ARRIVAL[remote ? "remote" : "normal"];
+  // 지금 시각만 적으면 모델이 그 시각을 마감으로, 도착일에 제주 추가 기간을 또 더해 말했다. 마감과 '이미 넣음'을 함께 적는다
   return {
     fee, shipsOn, arrives,
     message: [
       fee !== null && `상품값 ${won(amount!)}이면 배송비는 ${won(fee)}이에요(${base}${remote ? ", 제주·도서산간 추가 3,000원" : ""}). 상품값과 더하면 ${won(amount! + fee)}이에요.`,
-      `${dateLabel(date)} ${time}에 결제하면 ${sameDay ? "그날 출고되고" : `그날 출고되지 않아요. 평일 오후 2시 전에 결제해야 그날 출고돼요. ${shipsOn ? `이 주문은 다음 영업일인 ${dateLabel(shipsOn)}에 출고되고` : "다음 영업일에 출고되고"}`}, ${arrives ? `${dateLabel(arrives.from)}~${dateLabel(arrives.to)}에 도착할 예정이에요.` : `출고한 뒤 ${min}~${max}일 걸려요.`}`,
+      `${sameDay ? `${dateLabel(date)}은 오후 2시 전에 결제하면 그날 출고되고` : `${dateLabel(date)} ${time}에 결제하면 그날 출고되지 않아요. 평일 오후 2시 전에 결제해야 그날 출고돼요. ${shipsOn ? `이 주문은 다음 영업일인 ${dateLabel(shipsOn)}에 출고되고` : "다음 영업일에 출고되고"}`}, ${arrives ? `${dateLabel(arrives.from)}~${dateLabel(arrives.to)}에 도착할 예정이에요${remote ? "(제주·도서산간에 더 걸리는 날을 이미 넣은 날짜)" : ""}.` : `출고한 뒤 ${min}~${max}일 걸려요.`}`,
     ].filter(Boolean).join(" "),
   };
 }
