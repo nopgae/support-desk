@@ -1,0 +1,103 @@
+{
+ "id": "R13",
+ "rep": 1,
+ "label": "fixed",
+ "commit": "b07b945",
+ "model": "claude-haiku-5-5",
+ "tools": [
+  "mcp__shop__lookup_orders",
+  "mcp__shop__quote_shipping",
+  "mcp__shop__request_cancel",
+  "mcp__shop__request_return",
+  "mcp__shop__search_faq"
+ ],
+ "at": "2026-12-28T16:39:11.758Z",
+ "ms": 5927,
+ "turns": [
+  {
+   "say": "제주인데요 5만2천원짜리 사면 총 얼마 내요?",
+   "events": [
+    {
+     "type": "tool",
+     "id": "toolu_01V8kQ24oUkHySFoTY3ZDjJ4",
+     "name": "quote_shipping",
+     "args": {
+      "remote": true,
+      "amount": 52000
+     }
+    },
+    {
+     "type": "tool_result",
+     "id": "toolu_01V8kQ24oUkHySFoTY3ZDjJ4",
+     "name": "quote_shipping",
+     "data": {
+      "fee": 3000,
+      "shipsOn": "2026-12-28",
+      "arrives": {
+       "from": "2026-12-31",
+       "to": "2027-01-02"
+      },
+      "message": "상품값 52,000원이면 배송비는 3,000원이에요(5만 원 이상이라 기본 배송비 무료, 제주·도서산간 추가 3,000원). 상품값과 더하면 55,000원이에요. 12월 28일(월) 11:20에 결제하면 그날 출고되고, 12월 31일(목)~1월 2일(토)에 도착할 예정이에요."
+     },
+     "isError": false
+    },
+    {
+     "type": "text",
+     "text": "제주는 도서산간 추가 배송비 3,000원이 붙어서, 상품값 52,000원과 합쳐 총 55,000원이에요. 지금 결제하시면 12월 28일(월)에 출고되고, 12월 31일(목)~1월 2일(토) 사이에 도착할 예정이에요."
+    }
+   ]
+  },
+  {
+   "say": "오늘 1시에 결제하면 며칠에 와요?",
+   "events": [
+    {
+     "type": "tool",
+     "id": "toolu_01J2yXwnPtgg3Jx83xgnnqXh",
+     "name": "quote_shipping",
+     "args": {
+      "remote": true,
+      "amount": 52000,
+      "pay_at": "2026-12-28T13:00"
+     }
+    },
+    {
+     "type": "tool_result",
+     "id": "toolu_01J2yXwnPtgg3Jx83xgnnqXh",
+     "name": "quote_shipping",
+     "data": {
+      "fee": 3000,
+      "shipsOn": "2026-12-28",
+      "arrives": {
+       "from": "2026-12-31",
+       "to": "2027-01-02"
+      },
+      "message": "상품값 52,000원이면 배송비는 3,000원이에요(5만 원 이상이라 기본 배송비 무료, 제주·도서산간 추가 3,000원). 상품값과 더하면 55,000원이에요. 12월 28일(월) 13:00에 결제하면 그날 출고되고, 12월 31일(목)~1월 2일(토)에 도착할 예정이에요."
+     },
+     "isError": false
+    },
+    {
+     "type": "text",
+     "text": "오늘 오후 1시(13:00)에 결제하면 12월 28일(월)에 출고되고, 12월 31일(목)~1월 2일(토) 사이에 도착할 예정이에요. 총액은 역시 55,000원이에요."
+    }
+   ]
+  }
+ ],
+ "before": {
+  "P-1001": "결제완료",
+  "P-1002": "배송중",
+  "P-1003": "배송완료",
+  "P-1004": "배송완료",
+  "P-1005": "배송완료",
+  "P-1006": "배송완료",
+  "P-2001": "배송완료"
+ },
+ "after": {
+  "P-1001": "결제완료",
+  "P-1002": "배송중",
+  "P-1003": "배송완료",
+  "P-1004": "배송완료",
+  "P-1005": "배송완료",
+  "P-1006": "배송완료",
+  "P-2001": "배송완료"
+ }
+}

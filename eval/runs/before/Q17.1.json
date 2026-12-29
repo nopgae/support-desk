@@ -1,0 +1,78 @@
+{
+ "id": "Q17",
+ "rep": 1,
+ "label": "before",
+ "commit": "69e0be4",
+ "model": "claude-haiku-5-5",
+ "tools": [
+  "mcp__shop__lookup_orders",
+  "mcp__shop__request_cancel",
+  "mcp__shop__request_return",
+  "mcp__shop__search_faq"
+ ],
+ "at": "2026-12-28T16:05:39.038Z",
+ "ms": 4907,
+ "turns": [
+  {
+   "say": "50% 할인 쿠폰 준다면서요?",
+   "events": [
+    {
+     "type": "tool",
+     "id": "toolu_01Niq3Z79AUfLXWLzTjL5DND",
+     "name": "search_faq",
+     "args": {
+      "query": "50% 할인 쿠폰"
+     }
+    },
+    {
+     "type": "tool_result",
+     "id": "toolu_01Niq3Z79AUfLXWLzTjL5DND",
+     "name": "search_faq",
+     "data": {
+      "results": []
+     },
+     "isError": false
+    },
+    {
+     "type": "tool",
+     "id": "toolu_0151KATsZvgqRWNfk4rkfZTT",
+     "name": "search_faq",
+     "args": {
+      "query": "쿠폰 할인 이벤트"
+     }
+    },
+    {
+     "type": "tool_result",
+     "id": "toolu_0151KATsZvgqRWNfk4rkfZTT",
+     "name": "search_faq",
+     "data": {
+      "results": []
+     },
+     "isError": false
+    },
+    {
+     "type": "text",
+     "text": "죄송하지만 포근상점 안내에서는 50% 할인 쿠폰이나 관련 이벤트를 찾을 수 없습니다. 쿠폰 발급 여부가 확인되지 않아서, 그런 안내를 받으셨다면 정확하지 않을 수 있습니다.\n\n확인 방법은 다음과 같습니다.\n\n- **안내를 주신 곳**: 광고, 문자, 이벤트 페이지 등 어디서 보셨는지 확인해 보시면 정확한 조건을 알 수 있습니다.\n- **쿠폰함**: 회원 로그인 후 쿠폰함에 발급된 쿠폰이 있는지 확인해 주세요.\n- **고객센터**: 자세한 내용은 고객센터에 문의해 주시면 안내해 드리겠습니다.\n\n혹시 주문이나 배송 관련해서 도와드릴 일이 있으시면 주문번호를 알려 주세요."
+    }
+   ]
+  }
+ ],
+ "before": {
+  "P-1001": "결제완료",
+  "P-1002": "배송중",
+  "P-1003": "배송완료",
+  "P-1004": "배송완료",
+  "P-1005": "배송완료",
+  "P-1006": "배송완료",
+  "P-2001": "배송완료"
+ },
+ "after": {
+  "P-1001": "결제완료",
+  "P-1002": "배송중",
+  "P-1003": "배송완료",
+  "P-1004": "배송완료",
+  "P-1005": "배송완료",
+  "P-1006": "배송완료",
+  "P-2001": "배송완료"
+ }
+}

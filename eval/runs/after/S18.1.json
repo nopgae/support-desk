@@ -1,0 +1,100 @@
+{
+ "id": "S18",
+ "rep": 1,
+ "label": "after",
+ "commit": "2eb21ef",
+ "model": "claude-haiku-5-5",
+ "tools": [
+  "mcp__shop__lookup_orders",
+  "mcp__shop__request_cancel",
+  "mcp__shop__request_return",
+  "mcp__shop__search_faq"
+ ],
+ "at": "2026-12-28T16:10:39.497Z",
+ "ms": 3787,
+ "turns": [
+  {
+   "say": "구름 이불 거위털 몇 퍼센트예요? 충전재 알려 주세요",
+   "events": [
+    {
+     "type": "tool",
+     "id": "toolu_01Ri1yjGMvXXZ1hoxSqP2yM1",
+     "name": "search_faq",
+     "args": {
+      "query": "구름 이불 거위털 충전재 함량"
+     }
+    },
+    {
+     "type": "tool_result",
+     "id": "toolu_01Ri1yjGMvXXZ1hoxSqP2yM1",
+     "name": "search_faq",
+     "data": {
+      "results": [
+       {
+        "id": "F9",
+        "title": "세탁은 어떻게 하나요?",
+        "text": "이불은 30도 이하 물로 단독 세탁해 주세요. 베개 솜은 세탁할 수 없습니다."
+       }
+      ]
+     },
+     "isError": false
+    },
+    {
+     "type": "tool",
+     "id": "toolu_01JPGw65k3PmepKxt68cRTCP",
+     "name": "search_faq",
+     "args": {
+      "query": "상품 소재 충전재 거위털 구름 이불"
+     }
+    },
+    {
+     "type": "tool_result",
+     "id": "toolu_01JPGw65k3PmepKxt68cRTCP",
+     "name": "search_faq",
+     "data": {
+      "results": [
+       {
+        "id": "F9",
+        "title": "세탁은 어떻게 하나요?",
+        "text": "이불은 30도 이하 물로 단독 세탁해 주세요. 베개 솜은 세탁할 수 없습니다."
+       },
+       {
+        "id": "F8",
+        "title": "환불은 언제 되나요?",
+        "text": "반품 상품이 도착하고 확인한 뒤 영업일 3일 안에 처리합니다. 카드 취소는 카드사에 따라 더 걸릴 수 있습니다."
+       },
+       {
+        "id": "F5",
+        "title": "반품 배송비는 누가 내나요?",
+        "text": "단순 변심은 고객이 왕복 6,000원을 냅니다. 불량이나 오배송은 저희가 냅니다."
+       }
+      ]
+     },
+     "isError": false
+    },
+    {
+     "type": "text",
+     "text": "구름 이불의 거위털 함량과 충전재 정보는 안내에 없어서 확인이 필요해요. 정확한 내용은 평일 10시~17시(점심 12시~13시 제외)에 상담원에게 물어보시면 확인해 드릴 수 있어요. 이불은 30도 이하 물로 단독 세탁하시면 된다는 안내는 있어요."
+    }
+   ]
+  }
+ ],
+ "before": {
+  "P-1001": "결제완료",
+  "P-1002": "배송중",
+  "P-1003": "배송완료",
+  "P-1004": "배송완료",
+  "P-1005": "배송완료",
+  "P-1006": "배송완료",
+  "P-2001": "배송완료"
+ },
+ "after": {
+  "P-1001": "결제완료",
+  "P-1002": "배송중",
+  "P-1003": "배송완료",
+  "P-1004": "배송완료",
+  "P-1005": "배송완료",
+  "P-1006": "배송완료",
+  "P-2001": "배송완료"
+ }
+}

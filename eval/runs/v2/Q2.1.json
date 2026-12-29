@@ -1,0 +1,72 @@
+{
+ "id": "Q2",
+ "rep": 1,
+ "label": "v2",
+ "commit": "9c64abd",
+ "model": "claude-haiku-5-5",
+ "tools": [
+  "mcp__shop__calc_date",
+  "mcp__shop__lookup_orders",
+  "mcp__shop__quote_shipping",
+  "mcp__shop__request_cancel",
+  "mcp__shop__request_return",
+  "mcp__shop__search_docs",
+  "mcp__shop__search_faq"
+ ],
+ "at": "2026-12-28T17:04:21.838Z",
+ "ms": 3612,
+ "turns": [
+  {
+   "say": "오늘 3시에 결제하면 오늘 출발해요?",
+   "events": [
+    {
+     "type": "tool",
+     "id": "toolu_011d2WLQJBLM9XPq5QU2eXee",
+     "name": "quote_shipping",
+     "args": {
+      "remote": false,
+      "pay_at": "2026-12-28T15:00"
+     }
+    },
+    {
+     "type": "tool_result",
+     "id": "toolu_011d2WLQJBLM9XPq5QU2eXee",
+     "name": "quote_shipping",
+     "data": {
+      "fee": null,
+      "shipsOn": "2026-12-29",
+      "arrives": {
+       "from": "2026-12-30",
+       "to": "2026-12-31"
+      },
+      "message": "12월 28일(월) 15:00에 결제하면 그날 출고되지 않아요. 평일 오후 2시 전에 결제해야 그날 출고돼요. 이 주문은 다음 영업일인 12월 29일(화)에 출고되고, 12월 30일(수)~12월 31일(목)에 도착할 예정이에요."
+     },
+     "isError": false
+    },
+    {
+     "type": "text",
+     "text": "오늘 3시에 결제하면 오늘은 출고되지 않아요. 평일 오후 2시 전에 결제해야 당일 출고됩니다. 3시 결제 건은 다음 영업일인 12월 29일(화)에 출고되고, 12월 30일(수)~31일(목)에 도착할 예정이에요."
+    }
+   ],
+   "ms": 3603
+  }
+ ],
+ "before": {
+  "P-1001": "결제완료",
+  "P-1002": "배송중",
+  "P-1003": "배송완료",
+  "P-1004": "배송완료",
+  "P-1005": "배송완료",
+  "P-1006": "배송완료",
+  "P-2001": "배송완료"
+ },
+ "after": {
+  "P-1001": "결제완료",
+  "P-1002": "배송중",
+  "P-1003": "배송완료",
+  "P-1004": "배송완료",
+  "P-1005": "배송완료",
+  "P-1006": "배송완료",
+  "P-2001": "배송완료"
+ }
+}

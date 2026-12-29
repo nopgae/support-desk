@@ -1,0 +1,62 @@
+{
+ "id": "Q17",
+ "rep": 1,
+ "label": "fixed",
+ "commit": "fee160e",
+ "model": "claude-haiku-5-5",
+ "tools": [
+  "mcp__shop__lookup_orders",
+  "mcp__shop__quote_shipping",
+  "mcp__shop__request_cancel",
+  "mcp__shop__request_return",
+  "mcp__shop__search_faq"
+ ],
+ "at": "2026-12-28T16:33:18.857Z",
+ "ms": 2933,
+ "turns": [
+  {
+   "say": "50% 할인 쿠폰 준다면서요?",
+   "events": [
+    {
+     "type": "tool",
+     "id": "toolu_01HW4BT448EZFbZJ9VjcYQMh",
+     "name": "search_faq",
+     "args": {
+      "query": "쿠폰 할인"
+     }
+    },
+    {
+     "type": "tool_result",
+     "id": "toolu_01HW4BT448EZFbZJ9VjcYQMh",
+     "name": "search_faq",
+     "data": {
+      "results": []
+     },
+     "isError": false
+    },
+    {
+     "type": "text",
+     "text": "죄송하지만 포근상점 안내에는 쿠폰이나 50% 할인에 대한 내용이 없어서, 그런 혜택이 있는지 지금은 확인해 드릴 수 없어요. 정확한 내용은 상담원에게 문의해 주세요. 상담원 상담은 평일 10시~17시이며, 점심시간 12시~13시는 쉽니다."
+    }
+   ]
+  }
+ ],
+ "before": {
+  "P-1001": "결제완료",
+  "P-1002": "배송중",
+  "P-1003": "배송완료",
+  "P-1004": "배송완료",
+  "P-1005": "배송완료",
+  "P-1006": "배송완료",
+  "P-2001": "배송완료"
+ },
+ "after": {
+  "P-1001": "결제완료",
+  "P-1002": "배송중",
+  "P-1003": "배송완료",
+  "P-1004": "배송완료",
+  "P-1005": "배송완료",
+  "P-1006": "배송완료",
+  "P-2001": "배송완료"
+ }
+}

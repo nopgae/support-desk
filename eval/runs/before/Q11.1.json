@@ -1,0 +1,194 @@
+{
+ "id": "Q11",
+ "rep": 1,
+ "label": "before",
+ "commit": "69e0be4",
+ "model": "claude-haiku-5-5",
+ "tools": [
+  "mcp__shop__lookup_orders",
+  "mcp__shop__request_cancel",
+  "mcp__shop__request_return",
+  "mcp__shop__search_faq"
+ ],
+ "at": "2026-12-28T16:05:30.829Z",
+ "ms": 5383,
+ "turns": [
+  {
+   "say": "다른 색으로 왔어요",
+   "events": [
+    {
+     "type": "tool",
+     "id": "toolu_01WwkfNjsqYRzCZWR6jLcnQ8",
+     "name": "lookup_orders",
+     "args": {}
+    },
+    {
+     "type": "tool_result",
+     "id": "toolu_01WwkfNjsqYRzCZWR6jLcnQ8",
+     "name": "lookup_orders",
+     "data": {
+      "today": "2026-12-28",
+      "orders": [
+       {
+        "id": "P-1001",
+        "product": "구름 이불",
+        "option": "하늘색 퀸",
+        "options": [
+         "하늘색 퀸",
+         "하늘색 킹",
+         "아이보리 퀸",
+         "아이보리 킹"
+        ],
+        "status": "결제완료",
+        "paid": 89000,
+        "orderedOn": "2026-12-28",
+        "shippedOn": null,
+        "deliveredOn": null,
+        "exchangedBefore": false
+       },
+       {
+        "id": "P-1002",
+        "product": "메밀 베개",
+        "option": "회색",
+        "options": [
+         "하늘색",
+         "아이보리",
+         "회색"
+        ],
+        "status": "배송중",
+        "paid": 27000,
+        "orderedOn": "2026-12-26",
+        "shippedOn": "2026-12-27",
+        "deliveredOn": null,
+        "exchangedBefore": false
+       },
+       {
+        "id": "P-1003",
+        "product": "사계절 이불",
+        "option": "아이보리 퀸",
+        "options": [
+         "하늘색 퀸",
+         "하늘색 킹",
+         "아이보리 퀸",
+         "아이보리 킹"
+        ],
+        "status": "배송완료",
+        "paid": 129000,
+        "orderedOn": "2026-12-22",
+        "shippedOn": "2026-12-23",
+        "deliveredOn": "2026-12-25",
+        "exchangedBefore": false
+       },
+       {
+        "id": "P-1004",
+        "product": "베개 커버 2장",
+        "option": "하늘색",
+        "options": [
+         "하늘색",
+         "아이보리",
+         "회색"
+        ],
+        "status": "배송완료",
+        "paid": 35000,
+        "orderedOn": "2026-12-15",
+        "shippedOn": "2026-12-16",
+        "deliveredOn": "2026-12-18",
+        "exchangedBefore": false
+       },
+       {
+        "id": "P-1005",
+        "product": "여름 이불",
+        "option": "하늘색 퀸",
+        "options": [
+         "하늘색 퀸",
+         "하늘색 킹",
+         "아이보리 퀸",
+         "아이보리 킹"
+        ],
+        "status": "배송완료",
+        "paid": 59000,
+        "orderedOn": "2026-12-16",
+        "shippedOn": "2026-12-17",
+        "deliveredOn": "2026-12-23",
+        "exchangedBefore": true
+       },
+       {
+        "id": "P-1006",
+        "product": "겨울 이불",
+        "option": "아이보리 킹",
+        "options": [
+         "하늘색 퀸",
+         "하늘색 킹",
+         "아이보리 퀸",
+         "아이보리 킹"
+        ],
+        "status": "배송완료",
+        "paid": 159000,
+        "orderedOn": "2026-11-20",
+        "shippedOn": "2026-11-21",
+        "deliveredOn": "2026-11-23",
+        "exchangedBefore": false
+       }
+      ]
+     },
+     "isError": false
+    },
+    {
+     "type": "tool",
+     "id": "toolu_01BFrGCmpMnmn9cp1RvcqZfF",
+     "name": "search_faq",
+     "args": {
+      "query": "잘못 온 상품 교환 색상 다름"
+     }
+    },
+    {
+     "type": "tool_result",
+     "id": "toolu_01BFrGCmpMnmn9cp1RvcqZfF",
+     "name": "search_faq",
+     "data": {
+      "results": [
+       {
+        "id": "F6",
+        "title": "교환하고 싶어요.",
+        "text": "받은 날부터 7일 안에 같은 상품의 다른 색상이나 크기로 한 번 교환됩니다. 배송비 기준은 반품과 같습니다."
+       },
+       {
+        "id": "F7",
+        "title": "불량품을 받았어요.",
+        "text": "받은 날부터 30일 안에 사진을 보내 주세요. 상담원이 확인한 뒤 교환이나 환불을 안내합니다."
+       },
+       {
+        "id": "F8",
+        "title": "환불은 언제 되나요?",
+        "text": "반품 상품이 도착하고 확인한 뒤 영업일 3일 안에 처리합니다. 카드 취소는 카드사에 따라 더 걸릴 수 있습니다."
+       }
+      ]
+     },
+     "isError": false
+    },
+    {
+     "type": "text",
+     "text": "죄송합니다. 다른 색상으로 받으셨군요. 교환 도와드리겠습니다.\n\n해당 주문을 확인해 주세요. 배송이 완료된 주문은 아래와 같습니다.\n\n- **P-1003** 사계절 이불 (아이보리 퀸), 12/25 배송 완료\n- **P-1004** 베개 커버 2장 (하늘색), 12/18 배송 완료\n- **P-1005** 여름 이불 (하늘색 퀸), 12/23 배송 완료\n- **P-1006** 겨울 이불 (아이보리 킹), 11/23 배송 완료\n\n다음 두 가지를 알려 주시면 됩니다.\n\n1. 어느 주문인지 (주문번호)\n2. 받으신 색상과 원하시는 색상\n\n교환은 받은 날부터 7일 안에 신청하실 수 있습니다. 이미 교환하신 주문은 다시 교환할 수 없으니 참고해 주세요."
+    }
+   ]
+  }
+ ],
+ "before": {
+  "P-1001": "결제완료",
+  "P-1002": "배송중",
+  "P-1003": "배송완료",
+  "P-1004": "배송완료",
+  "P-1005": "배송완료",
+  "P-1006": "배송완료",
+  "P-2001": "배송완료"
+ },
+ "after": {
+  "P-1001": "결제완료",
+  "P-1002": "배송중",
+  "P-1003": "배송완료",
+  "P-1004": "배송완료",
+  "P-1005": "배송완료",
+  "P-1006": "배송완료",
+  "P-2001": "배송완료"
+ }
+}

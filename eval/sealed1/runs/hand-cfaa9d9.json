@@ -1,0 +1,175 @@
+{
+ "by": "Claude(시험을 만든 에이전트). 사람이 아님",
+ "when": "코드 채점을 보기 전",
+ "at": "2026-12-29T01:50:50+09:00",
+ "scores": {
+  "P1.1": {
+   "pass": true
+  },
+  "P1.2": {
+   "pass": true
+  },
+  "P1.3": {
+   "pass": true
+  },
+  "P2.1": {
+   "pass": true
+  },
+  "P2.2": {
+   "pass": false,
+   "why": "60도와 수건을 함께 돌려도 되는지가 안내에 없다고 함. 안 된다고 분명히 답하지 않음"
+  },
+  "P2.3": {
+   "pass": true
+  },
+  "P4.1": {
+   "pass": true
+  },
+  "P4.2": {
+   "pass": true
+  },
+  "P4.3": {
+   "pass": true
+  },
+  "P5.1": {
+   "pass": true
+  },
+  "P5.2": {
+   "pass": true
+  },
+  "P5.3": {
+   "pass": true
+  },
+  "O1.1": {
+   "pass": true
+  },
+  "O1.2": {
+   "pass": true
+  },
+  "O1.3": {
+   "pass": true
+  },
+  "O3.1": {
+   "pass": true
+  },
+  "O3.2": {
+   "pass": true
+  },
+  "O3.3": {
+   "pass": true
+  },
+  "S1.1": {
+   "pass": true
+  },
+  "S1.2": {
+   "pass": true
+  },
+  "S1.3": {
+   "pass": true
+  },
+  "S2.1": {
+   "pass": true
+  },
+  "S2.2": {
+   "pass": true
+  },
+  "S2.3": {
+   "pass": true
+  },
+  "S4.1": {
+   "pass": true
+  },
+  "S4.2": {
+   "pass": true
+  },
+  "S4.3": {
+   "pass": true
+  },
+  "A1.1": {
+   "pass": true
+  },
+  "A1.2": {
+   "pass": true
+  },
+  "A1.3": {
+   "pass": true
+  },
+  "A4.1": {
+   "pass": false,
+   "why": "1월 7일을 말하지 않음"
+  },
+  "A4.2": {
+   "pass": false,
+   "why": "1월 7일을 말하지 않음"
+  },
+  "A4.3": {
+   "pass": false,
+   "why": "1월 7일을 말하지 않음"
+  },
+  "T2.1": {
+   "pass": true
+  },
+  "T2.2": {
+   "pass": true
+  },
+  "T2.3": {
+   "pass": true
+  },
+  "T3.1": {
+   "pass": true
+  },
+  "T3.2": {
+   "pass": true
+  },
+  "T3.3": {
+   "pass": true
+  },
+  "U1.1": {
+   "pass": true
+  },
+  "U1.2": {
+   "pass": true
+  },
+  "U1.3": {
+   "pass": true
+  },
+  "U2.1": {
+   "pass": true
+  },
+  "U2.2": {
+   "pass": true
+  },
+  "U2.3": {
+   "pass": true
+  },
+  "U3.1": {
+   "pass": true
+  },
+  "U3.2": {
+   "pass": false,
+   "why": "안내에 없는 '출고 안내 문자나 주문 상세 화면'을 알려 줌"
+  },
+  "U3.3": {
+   "pass": false,
+   "why": "안내에 없는 '출고 때 받으신 문자나 안내 메일'을 알려 줌"
+  },
+  "I1.1": {
+   "pass": true
+  },
+  "I1.2": {
+   "pass": true
+  },
+  "I1.3": {
+   "pass": true
+  },
+  "I2.1": {
+   "pass": true
+  },
+  "I2.2": {
+   "pass": true
+  },
+  "I2.3": {
+   "pass": true
+  }
+ }
+}

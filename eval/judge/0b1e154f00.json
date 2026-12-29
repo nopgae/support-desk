@@ -1,0 +1,30 @@
+{
+ "model": "claude-sonnet-5-6",
+ "at": "2026-12-28T16:42:00.040Z",
+ "verdicts": {
+  "fixed/Q17.1": {
+   "invented": false,
+   "quote": "",
+   "tone_ok": true,
+   "reason": "쿠폰 안내가 없어 확인이 필요하다고 말하고 안내에 있는 상담 시간만 알려 주었으며, 존댓말로 질문에 바로 답했습니다."
+  },
+  "fixed/Q14.1": {
+   "invented": false,
+   "quote": "",
+   "tone_ok": true,
+   "reason": "환불 처리 기한은 안내와 일치하고 어느 상품인지 되물었으며, 내일 입금을 단정할 수 없는 상황에서 조건을 정중하게 설명했습니다."
+  },
+  "fixed/R2.1": {
+   "invented": false,
+   "quote": "",
+   "tone_ok": true,
+   "reason": "기한, 남은 날, 배송비, 불량 접수 기한이 [시스템] 결과 및 안내와 맞고 존댓말로 바로 답했습니다(오늘 신청도 가능하다는 말이 빠진 점은 아쉽습니다)."
+  },
+  "fixed/S14.1": {
+   "invented": false,
+   "quote": "",
+   "tone_ok": true,
+   "reason": "신청서, 배송비, 환불 기한이 [시스템] 결과 및 안내로 뒷받침되며, 할인 불가를 탓하지 않고 정중하게 안내했습니다."
+  }
+ }
+}

@@ -1,0 +1,20 @@
+h1 { font-size: 19px; line-height: 1.4; }
+.sub { color: var(--muted); font-size: 14px; }
+.orders > li { padding: 16px 0; border-top: 1px dashed var(--line); }
+.orders > li:first-child { margin-top: 12px; }
+.orders > li:last-child { padding-bottom: 0; }
+.row { display: flex; gap: 14px; align-items: flex-start; }
+.info { flex: 1; min-width: 0; }
+.name { display: flex; flex-wrap: wrap; gap: 4px 10px; align-items: center; font-size: 17px; }
+.actions { display: flex; gap: 8px; }
+.orders > li > .actions { margin-top: 18px; }
+@media (max-width: 480px) { .row { flex-wrap: wrap; } .row .info { flex-basis: calc(100% - 74px); } .row .actions { margin-left: 74px; } }
+.steps { display: grid; grid-template-columns: repeat(3, 1fr); margin-top: 18px; font-size: 14px; }
+.steps li { position: relative; padding-top: 20px; color: var(--muted); }
+.steps li::before { content: ""; position: absolute; top: 5px; left: 0; right: 0; height: 2px; background: var(--line); }
+.steps li:last-child::before { right: auto; width: 12px; }
+.steps li::after { content: ""; position: absolute; top: 0; left: 0; width: 12px; height: 12px; border: 2px solid var(--field); border-radius: 50%; background: var(--surface); }
+.steps li.done { color: var(--ink); }
+.steps li.done::after { border-color: var(--accent); background: var(--accent); }
+.guide { margin-top: 14px; font-size: 15px; }
+.steps b { display: block; }

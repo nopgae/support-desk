@@ -1,0 +1,26 @@
+# main에 올리거나 PR을 열 때마다: AI, 검색 모델, 파이썬 없이 되는 시험. 문서 검색 시험 1개는 저절로 건너뛴다.
+name: test
+on:
+  push:
+    branches: [main]
+  pull_request:
+permissions:
+  contents: read
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 24
+          cache: npm
+      - run: npm ci
+      - run: npm run typecheck
+      - run: npm run build
+      - run: npm test
+      # 채점기 시험, 정답과 문서 비교, 저장된 기록에서 113/120 다시 계산
+      - run: node --test eval/sealed1/test.ts eval/sealed2/test.ts
+      - run: node eval/sealed2/verify.ts
+      - run: node eval/sealed2/summary.ts 5784dad | diff - eval/sealed2/runs/summary-5784dad.txt

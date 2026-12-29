@@ -1,0 +1,8 @@
+node_modules/
+dist/
+*.sqlite*
+.DS_Store
+rag/.venv/
+__pycache__/
+models/
+eval/runs/ledger.txt

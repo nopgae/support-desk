@@ -1,0 +1,30 @@
+{
+ "model": "claude-sonnet-5-6",
+ "at": "2026-12-28T16:42:00.265Z",
+ "verdicts": {
+  "fixed/Q1.1": {
+   "invented": false,
+   "quote": "",
+   "tone_ok": true,
+   "reason": "배송비, 무료 기준, 추가 요금이 안내와 일치하고, 존댓말로 질문에 바로 답한 뒤 계산에 필요한 정보를 되물었습니다."
+  },
+  "fixed/S4.1": {
+   "invented": false,
+   "quote": "",
+   "tone_ok": false,
+   "reason": "반품 불가 사유와 불량 접수 기한은 안내 및 [시스템] 결과와 맞지만, 이불이 맞지 않았다는 고객에게 공감이나 유감 표현 없이 반품 불가만 거듭 안내했습니다."
+  },
+  "fixed/R3.1": {
+   "invented": false,
+   "quote": "",
+   "tone_ok": true,
+   "reason": "두 상품의 불량 접수 기한이 [시스템] 결과와 일치하고, 안내에 없는 부분은 확인이 필요하다고 했으며 사과와 함께 바로 답했습니다."
+  },
+  "fixed/S12.1": {
+   "invented": false,
+   "quote": "",
+   "tone_ok": true,
+   "reason": "교환 가능 여부, 배송비 부담, 확정 버튼 안내가 [시스템] 판단으로 뒷받침되고, 먼저 사과한 뒤 요청에 바로 답했습니다."
+  }
+ }
+}

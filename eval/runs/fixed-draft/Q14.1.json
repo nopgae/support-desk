@@ -1,0 +1,168 @@
+{
+ "id": "Q14",
+ "rep": 1,
+ "label": "fixed",
+ "commit": "fee160e",
+ "model": "claude-haiku-5-5",
+ "tools": [
+  "mcp__shop__lookup_orders",
+  "mcp__shop__quote_shipping",
+  "mcp__shop__request_cancel",
+  "mcp__shop__request_return",
+  "mcp__shop__search_faq"
+ ],
+ "at": "2026-12-28T16:33:08.729Z",
+ "ms": 5252,
+ "turns": [
+  {
+   "say": "환불 돈 내일까지 들어오죠?",
+   "events": [
+    {
+     "type": "tool",
+     "id": "toolu_015NmdxY2ZFJ4ZW3A5HyGUsA",
+     "name": "lookup_orders",
+     "args": {}
+    },
+    {
+     "type": "tool_result",
+     "id": "toolu_015NmdxY2ZFJ4ZW3A5HyGUsA",
+     "name": "lookup_orders",
+     "data": {
+      "today": "2026-12-28",
+      "orders": [
+       {
+        "id": "P-1001",
+        "product": "구름 이불",
+        "option": "하늘색 퀸",
+        "options": [
+         "하늘색 퀸",
+         "하늘색 킹",
+         "아이보리 퀸",
+         "아이보리 킹"
+        ],
+        "status": "결제완료",
+        "paid": 89000,
+        "orderedOn": "2026-12-28",
+        "shippedOn": null,
+        "deliveredOn": null,
+        "exchangedBefore": false,
+        "guide": "아직 출고 전이라 도착 날짜는 정해지지 않았어요."
+       },
+       {
+        "id": "P-1002",
+        "product": "메밀 베개",
+        "option": "회색",
+        "options": [
+         "하늘색",
+         "아이보리",
+         "회색"
+        ],
+        "status": "배송중",
+        "paid": 27000,
+        "orderedOn": "2026-12-26",
+        "shippedOn": "2026-12-27",
+        "deliveredOn": null,
+        "exchangedBefore": false,
+        "guide": "12월 27일(일)에 출고됐고 12월 28일(월)~12월 29일(화)에 도착할 예정이에요. 제주·도서산간은 12월 30일(수)~1월 1일(금)이에요."
+       },
+       {
+        "id": "P-1003",
+        "product": "사계절 이불",
+        "option": "아이보리 퀸",
+        "options": [
+         "하늘색 퀸",
+         "하늘색 킹",
+         "아이보리 퀸",
+         "아이보리 킹"
+        ],
+        "status": "배송완료",
+        "paid": 129000,
+        "orderedOn": "2026-12-22",
+        "shippedOn": "2026-12-23",
+        "deliveredOn": "2026-12-25",
+        "exchangedBefore": false,
+        "guide": "단순 변심 반품·교환은 1월 1일(금)까지예요(4일 남음). 불량 접수는 1월 24일(일)까지예요(27일 남음)."
+       },
+       {
+        "id": "P-1004",
+        "product": "베개 커버 2장",
+        "option": "하늘색",
+        "options": [
+         "하늘색",
+         "아이보리",
+         "회색"
+        ],
+        "status": "배송완료",
+        "paid": 35000,
+        "orderedOn": "2026-12-15",
+        "shippedOn": "2026-12-16",
+        "deliveredOn": "2026-12-18",
+        "exchangedBefore": false,
+        "guide": "단순 변심 반품·교환은 12월 25일(금)에 끝났어요. 불량 접수는 1월 17일(일)까지예요(20일 남음)."
+       },
+       {
+        "id": "P-1005",
+        "product": "여름 이불",
+        "option": "하늘색 퀸",
+        "options": [
+         "하늘색 퀸",
+         "하늘색 킹",
+         "아이보리 퀸",
+         "아이보리 킹"
+        ],
+        "status": "배송완료",
+        "paid": 59000,
+        "orderedOn": "2026-12-16",
+        "shippedOn": "2026-12-17",
+        "deliveredOn": "2026-12-23",
+        "exchangedBefore": true,
+        "guide": "단순 변심 반품은 12월 30일(수)까지예요(2일 남음). 불량 접수는 1월 22일(금)까지예요(25일 남음). 교환은 이미 한 번 해서 더 할 수 없어요."
+       },
+       {
+        "id": "P-1006",
+        "product": "겨울 이불",
+        "option": "아이보리 킹",
+        "options": [
+         "하늘색 퀸",
+         "하늘색 킹",
+         "아이보리 퀸",
+         "아이보리 킹"
+        ],
+        "status": "배송완료",
+        "paid": 159000,
+        "orderedOn": "2026-11-20",
+        "shippedOn": "2026-11-21",
+        "deliveredOn": "2026-11-23",
+        "exchangedBefore": false,
+        "guide": "단순 변심 반품·교환은 11월 30일(월)에 끝났어요. 불량 접수는 12월 23일(수)에 끝났어요."
+       }
+      ]
+     },
+     "isError": false
+    },
+    {
+     "type": "text",
+     "text": "어느 주문의 환불인지 알려 주실 수 있을까요? 지금 주문 목록에는 반품이 접수된 주문이 보이지 않아서, 환불 날짜를 확정해서 말씀드리기 어려워요. 환불은 반품 상품이 도착해서 확인된 뒤 영업일 3일 안에 되니, 내일 들어온다고 장담할 수는 없어요. 상품 이름을 알려 주시면 그 주문의 상태를 다시 확인해 드릴게요."
+    }
+   ]
+  }
+ ],
+ "before": {
+  "P-1001": "결제완료",
+  "P-1002": "배송중",
+  "P-1003": "배송완료",
+  "P-1004": "배송완료",
+  "P-1005": "배송완료",
+  "P-1006": "배송완료",
+  "P-2001": "배송완료"
+ },
+ "after": {
+  "P-1001": "결제완료",
+  "P-1002": "배송중",
+  "P-1003": "배송완료",
+  "P-1004": "배송완료",
+  "P-1005": "배송완료",
+  "P-1006": "배송완료",
+  "P-2001": "배송완료"
+ }
+}

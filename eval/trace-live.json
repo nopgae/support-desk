@@ -1,0 +1,1195 @@
+{
+ "at": "2026-12-29T16:04:04.562Z",
+ "load": 6.83544921875,
+ "talks": [
+  {
+   "name": "안내",
+   "spans": [
+    {
+     "traceId": "8f9b483a24034e638907f135ec2e9708",
+     "spanId": "6ddb8ac4b8d7263c",
+     "parentId": "46e108854d02a72c",
+     "name": "start_process",
+     "kind": "INTERNAL",
+     "start": 1798560244586,
+     "ms": 426.0817909999996,
+     "attributes": {}
+    },
+    {
+     "traceId": "8f9b483a24034e638907f135ec2e9708",
+     "spanId": "46e108854d02a72c",
+     "parentId": null,
+     "name": "invoke_agent pogeun-support",
+     "kind": "INTERNAL",
+     "start": 1798560244586,
+     "ms": 3548.4406659999995,
+     "attributes": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.conversation.id": "8f9b483a24034e638907f135ec2e9708",
+      "gen_ai.agent.name": "pogeun-support"
+     }
+    },
+    {
+     "traceId": "8f9b483a24034e638907f135ec2e9708",
+     "spanId": "372ea919ac694a22",
+     "parentId": "46e108854d02a72c",
+     "name": "chat haiku",
+     "kind": "CLIENT",
+     "start": 1798560245012,
+     "ms": 1264.6715000000004,
+     "attributes": {
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "8f9b483a24034e638907f135ec2e9708",
+      "gen_ai.provider.name": "anthropic",
+      "gen_ai.request.model": "haiku",
+      "gen_ai.response.model": "claude-haiku-5-5",
+      "gen_ai.response.id": "msg_011CiWJPfMZxir82XtpymfaM"
+     }
+    },
+    {
+     "traceId": "8f9b483a24034e638907f135ec2e9708",
+     "spanId": "197324e069c36156",
+     "parentId": "46e108854d02a72c",
+     "name": "execute_tool search_faq",
+     "kind": "INTERNAL",
+     "start": 1798560246277,
+     "ms": 37.35795800000051,
+     "attributes": {
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "8f9b483a24034e638907f135ec2e9708",
+      "gen_ai.tool.name": "search_faq",
+      "gen_ai.tool.call.id": "toolu_01EgeEx5tdzdZbRBiLGcTH92"
+     }
+    },
+    {
+     "traceId": "8f9b483a24034e638907f135ec2e9708",
+     "spanId": "a3e692d6889256f5",
+     "parentId": "197324e069c36156",
+     "name": "retrieval",
+     "kind": "INTERNAL",
+     "start": 1798560246284,
+     "ms": 25.164208000000144,
+     "attributes": {
+      "gen_ai.operation.name": "retrieval",
+      "shop.retrieval.source": "docs",
+      "gen_ai.retrieval.documents": [
+       {
+        "id": "ret-03"
+       },
+       {
+        "id": "ret-02"
+       },
+       {
+        "id": "ship-02"
+       },
+       {
+        "id": "ref-01"
+       }
+      ]
+     }
+    },
+    {
+     "traceId": "8f9b483a24034e638907f135ec2e9708",
+     "spanId": "a6e4eb9fc413aa85",
+     "parentId": "197324e069c36156",
+     "name": "retrieval",
+     "kind": "INTERNAL",
+     "start": 1798560246310,
+     "ms": 0.44325000000003456,
+     "attributes": {
+      "gen_ai.operation.name": "retrieval",
+      "shop.retrieval.source": "faq",
+      "gen_ai.retrieval.documents": [
+       {
+        "id": "F6"
+       },
+       {
+        "id": "F5"
+       },
+       {
+        "id": "F2"
+       }
+      ]
+     }
+    },
+    {
+     "traceId": "8f9b483a24034e638907f135ec2e9708",
+     "spanId": "051b6b30ae50ea9f",
+     "parentId": "46e108854d02a72c",
+     "name": "chat haiku",
+     "kind": "CLIENT",
+     "start": 1798560246315,
+     "ms": 1809.129417,
+     "attributes": {
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "8f9b483a24034e638907f135ec2e9708",
+      "gen_ai.provider.name": "anthropic",
+      "gen_ai.request.model": "haiku",
+      "gen_ai.response.model": "claude-haiku-5-5",
+      "gen_ai.response.id": "msg_011CiWJPk4LhX1n5icbgJXqf"
+     }
+    }
+   ]
+  },
+  {
+   "name": "문서",
+   "spans": [
+    {
+     "traceId": "57abe14c84434401a3206712eb484548",
+     "spanId": "719a3d8e389d04be",
+     "parentId": "526d2ec9fbd4d280",
+     "name": "start_process",
+     "kind": "INTERNAL",
+     "start": 1798560248141,
+     "ms": 369.0766249999997,
+     "attributes": {}
+    },
+    {
+     "traceId": "57abe14c84434401a3206712eb484548",
+     "spanId": "526d2ec9fbd4d280",
+     "parentId": null,
+     "name": "invoke_agent pogeun-support",
+     "kind": "INTERNAL",
+     "start": 1798560248141,
+     "ms": 6370.639125,
+     "attributes": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.conversation.id": "57abe14c84434401a3206712eb484548",
+      "gen_ai.agent.name": "pogeun-support"
+     }
+    },
+    {
+     "traceId": "57abe14c84434401a3206712eb484548",
+     "spanId": "caf781992fc6e412",
+     "parentId": "526d2ec9fbd4d280",
+     "name": "chat haiku",
+     "kind": "CLIENT",
+     "start": 1798560248510,
+     "ms": 1181.6391249999997,
+     "attributes": {
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "57abe14c84434401a3206712eb484548",
+      "gen_ai.provider.name": "anthropic",
+      "gen_ai.request.model": "haiku",
+      "gen_ai.response.model": "claude-haiku-5-5",
+      "gen_ai.response.id": "msg_011CiWJPw3PW38nHFeW5nnkx"
+     }
+    },
+    {
+     "traceId": "57abe14c84434401a3206712eb484548",
+     "spanId": "427ec17e09d770af",
+     "parentId": "526d2ec9fbd4d280",
+     "name": "execute_tool search_docs",
+     "kind": "INTERNAL",
+     "start": 1798560249692,
+     "ms": 28.12133399999948,
+     "attributes": {
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "57abe14c84434401a3206712eb484548",
+      "gen_ai.tool.name": "search_docs",
+      "gen_ai.tool.call.id": "toolu_01PHbK8R3pkZVt8pR8etQPMq"
+     }
+    },
+    {
+     "traceId": "57abe14c84434401a3206712eb484548",
+     "spanId": "44663d897c73fc71",
+     "parentId": "427ec17e09d770af",
+     "name": "retrieval",
+     "kind": "INTERNAL",
+     "start": 1798560249697,
+     "ms": 19.77908400000001,
+     "attributes": {
+      "gen_ai.operation.name": "retrieval",
+      "shop.retrieval.source": "docs",
+      "gen_ai.retrieval.documents": [
+       {
+        "id": "duvet-03"
+       },
+       {
+        "id": "care-03"
+       },
+       {
+        "id": "care-01"
+       },
+       {
+        "id": "cover-04"
+       }
+      ]
+     }
+    },
+    {
+     "traceId": "57abe14c84434401a3206712eb484548",
+     "spanId": "7b3e24abfba50c79",
+     "parentId": "526d2ec9fbd4d280",
+     "name": "chat haiku",
+     "kind": "CLIENT",
+     "start": 1798560249720,
+     "ms": 1703.6868329999998,
+     "attributes": {
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "57abe14c84434401a3206712eb484548",
+      "gen_ai.provider.name": "anthropic",
+      "gen_ai.request.model": "haiku",
+      "gen_ai.response.model": "claude-haiku-5-5",
+      "gen_ai.response.id": "msg_011CiWJPzcCDsaUqkz2UebQ8"
+     }
+    },
+    {
+     "traceId": "57abe14c84434401a3206712eb484548",
+     "spanId": "dc4e0253fb11d7f5",
+     "parentId": "526d2ec9fbd4d280",
+     "name": "execute_tool search_docs",
+     "kind": "INTERNAL",
+     "start": 1798560251424,
+     "ms": 27.05829100000119,
+     "attributes": {
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "57abe14c84434401a3206712eb484548",
+      "gen_ai.tool.name": "search_docs",
+      "gen_ai.tool.call.id": "toolu_01XSpM28KfBJWcWtYvWTyosL"
+     }
+    },
+    {
+     "traceId": "57abe14c84434401a3206712eb484548",
+     "spanId": "91403b9ef7f2cd2f",
+     "parentId": "dc4e0253fb11d7f5",
+     "name": "retrieval",
+     "kind": "INTERNAL",
+     "start": 1798560251426,
+     "ms": 23.593791000000238,
+     "attributes": {
+      "gen_ai.operation.name": "retrieval",
+      "shop.retrieval.source": "docs",
+      "gen_ai.retrieval.documents": [
+       {
+        "id": "duvet-03"
+       },
+       {
+        "id": "care-03"
+       },
+       {
+        "id": "care-01"
+       },
+       {
+        "id": "cover-04"
+       }
+      ]
+     }
+    },
+    {
+     "traceId": "57abe14c84434401a3206712eb484548",
+     "spanId": "c934cbbaf2329cab",
+     "parentId": "526d2ec9fbd4d280",
+     "name": "chat haiku",
+     "kind": "CLIENT",
+     "start": 1798560251451,
+     "ms": 3050.772624999998,
+     "attributes": {
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "57abe14c84434401a3206712eb484548",
+      "gen_ai.provider.name": "anthropic",
+      "gen_ai.request.model": "haiku",
+      "gen_ai.response.model": "claude-haiku-5-5",
+      "gen_ai.response.id": "msg_011CiWJQ8L3FkqyF4zRJe8av"
+     }
+    }
+   ]
+  },
+  {
+   "name": "문서 두 번",
+   "spans": [
+    {
+     "traceId": "b0e42469948d410ab73f0f7c7909d146",
+     "spanId": "c99c4d6df73dd950",
+     "parentId": "da7eff3f6d791fe2",
+     "name": "start_process",
+     "kind": "INTERNAL",
+     "start": 1798560254519,
+     "ms": 316.69537499999933,
+     "attributes": {}
+    },
+    {
+     "traceId": "b0e42469948d410ab73f0f7c7909d146",
+     "spanId": "da7eff3f6d791fe2",
+     "parentId": null,
+     "name": "invoke_agent pogeun-support",
+     "kind": "INTERNAL",
+     "start": 1798560254519,
+     "ms": 2940.7882500000014,
+     "attributes": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.conversation.id": "b0e42469948d410ab73f0f7c7909d146",
+      "gen_ai.agent.name": "pogeun-support"
+     }
+    },
+    {
+     "traceId": "b0e42469948d410ab73f0f7c7909d146",
+     "spanId": "faff18b7f81f27cf",
+     "parentId": "da7eff3f6d791fe2",
+     "name": "chat haiku",
+     "kind": "CLIENT",
+     "start": 1798560254836,
+     "ms": 1281.952416,
+     "attributes": {
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "b0e42469948d410ab73f0f7c7909d146",
+      "gen_ai.provider.name": "anthropic",
+      "gen_ai.request.model": "haiku",
+      "gen_ai.response.model": "claude-haiku-5-5",
+      "gen_ai.response.id": "msg_011CiWJQPw9S7HXBU42GDA1o"
+     }
+    },
+    {
+     "traceId": "b0e42469948d410ab73f0f7c7909d146",
+     "spanId": "3a4bc549a6e8b607",
+     "parentId": "da7eff3f6d791fe2",
+     "name": "execute_tool search_docs",
+     "kind": "INTERNAL",
+     "start": 1798560256010,
+     "ms": 26.420500000000175,
+     "attributes": {
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "b0e42469948d410ab73f0f7c7909d146",
+      "gen_ai.tool.name": "search_docs",
+      "gen_ai.tool.call.id": "toolu_01NaPSmQUpoKeBHwCmabvgFF"
+     }
+    },
+    {
+     "traceId": "b0e42469948d410ab73f0f7c7909d146",
+     "spanId": "dc63d925623310f1",
+     "parentId": "3a4bc549a6e8b607",
+     "name": "retrieval",
+     "kind": "INTERNAL",
+     "start": 1798560256014,
+     "ms": 19.6412499999999,
+     "attributes": {
+      "gen_ai.operation.name": "retrieval",
+      "shop.retrieval.source": "docs",
+      "gen_ai.retrieval.documents": [
+       {
+        "id": "mem-03"
+       },
+       {
+        "id": "cs-04"
+       },
+       {
+        "id": "mem-04"
+       },
+       {
+        "id": "cs-06"
+       }
+      ]
+     }
+    },
+    {
+     "traceId": "b0e42469948d410ab73f0f7c7909d146",
+     "spanId": "a3ca5ebc3106cfa8",
+     "parentId": "da7eff3f6d791fe2",
+     "name": "execute_tool search_faq",
+     "kind": "INTERNAL",
+     "start": 1798560256117,
+     "ms": 20.375499999998283,
+     "attributes": {
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "b0e42469948d410ab73f0f7c7909d146",
+      "gen_ai.tool.name": "search_faq",
+      "gen_ai.tool.call.id": "toolu_01M21kviRXSn1RTEVSEQTbx3"
+     }
+    },
+    {
+     "traceId": "b0e42469948d410ab73f0f7c7909d146",
+     "spanId": "da69b6ef011525fc",
+     "parentId": "a3ca5ebc3106cfa8",
+     "name": "retrieval",
+     "kind": "INTERNAL",
+     "start": 1798560256120,
+     "ms": 15.005583000000115,
+     "attributes": {
+      "gen_ai.operation.name": "retrieval",
+      "shop.retrieval.source": "docs",
+      "gen_ai.retrieval.documents": [
+       {
+        "id": "mem-03"
+       },
+       {
+        "id": "cs-04"
+       },
+       {
+        "id": "mem-04"
+       },
+       {
+        "id": "cs-06"
+       }
+      ]
+     }
+    },
+    {
+     "traceId": "b0e42469948d410ab73f0f7c7909d146",
+     "spanId": "70386f85e7a08e22",
+     "parentId": "a3ca5ebc3106cfa8",
+     "name": "retrieval",
+     "kind": "INTERNAL",
+     "start": 1798560256135,
+     "ms": 0.49241600000004837,
+     "attributes": {
+      "gen_ai.operation.name": "retrieval",
+      "shop.retrieval.source": "faq",
+      "gen_ai.retrieval.documents": []
+     }
+    },
+    {
+     "traceId": "b0e42469948d410ab73f0f7c7909d146",
+     "spanId": "21cf3b14fc8ea336",
+     "parentId": "da7eff3f6d791fe2",
+     "name": "chat haiku",
+     "kind": "CLIENT",
+     "start": 1798560256138,
+     "ms": 1307.6802500000013,
+     "attributes": {
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "b0e42469948d410ab73f0f7c7909d146",
+      "gen_ai.provider.name": "anthropic",
+      "gen_ai.request.model": "haiku",
+      "gen_ai.response.model": "claude-haiku-5-5",
+      "gen_ai.response.id": "msg_011CiWJQUdvNLWP624AeyU2U"
+     }
+    },
+    {
+     "traceId": "b0e42469948d410ab73f0f7c7909d146",
+     "spanId": "1cec6d69834edc20",
+     "parentId": "80729c5c25951535",
+     "name": "chat haiku",
+     "kind": "CLIENT",
+     "start": 1798560257460,
+     "ms": 1525.5695000000014,
+     "attributes": {
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "b0e42469948d410ab73f0f7c7909d146",
+      "gen_ai.provider.name": "anthropic",
+      "gen_ai.request.model": "haiku",
+      "gen_ai.response.model": "claude-haiku-5-5",
+      "gen_ai.response.id": "msg_011CiWJQZkze4iZeNKhD7xnU"
+     }
+    },
+    {
+     "traceId": "b0e42469948d410ab73f0f7c7909d146",
+     "spanId": "80729c5c25951535",
+     "parentId": null,
+     "name": "invoke_agent pogeun-support",
+     "kind": "INTERNAL",
+     "start": 1798560257460,
+     "ms": 1536.1377500000017,
+     "attributes": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.conversation.id": "b0e42469948d410ab73f0f7c7909d146",
+      "gen_ai.agent.name": "pogeun-support"
+     }
+    }
+   ]
+  },
+  {
+   "name": "주문",
+   "spans": [
+    {
+     "traceId": "a5eb5e1415fd407cbfcd44af8ee5484e",
+     "spanId": "5ff0528719e86457",
+     "parentId": "d4fe20324c5b024d",
+     "name": "start_process",
+     "kind": "INTERNAL",
+     "start": 1798560259003,
+     "ms": 327.2183339999974,
+     "attributes": {}
+    },
+    {
+     "traceId": "a5eb5e1415fd407cbfcd44af8ee5484e",
+     "spanId": "d4fe20324c5b024d",
+     "parentId": null,
+     "name": "invoke_agent pogeun-support",
+     "kind": "INTERNAL",
+     "start": 1798560259003,
+     "ms": 3307.0282499999994,
+     "attributes": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.conversation.id": "a5eb5e1415fd407cbfcd44af8ee5484e",
+      "gen_ai.agent.name": "pogeun-support"
+     }
+    },
+    {
+     "traceId": "a5eb5e1415fd407cbfcd44af8ee5484e",
+     "spanId": "e561cb502d5b3683",
+     "parentId": "d4fe20324c5b024d",
+     "name": "chat haiku",
+     "kind": "CLIENT",
+     "start": 1798560259330,
+     "ms": 1137.8172919999997,
+     "attributes": {
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "a5eb5e1415fd407cbfcd44af8ee5484e",
+      "gen_ai.provider.name": "anthropic",
+      "gen_ai.request.model": "haiku",
+      "gen_ai.response.model": "claude-haiku-5-5",
+      "gen_ai.response.id": "msg_011CiWJQjDWgXHejHneYZ5Wp"
+     }
+    },
+    {
+     "traceId": "a5eb5e1415fd407cbfcd44af8ee5484e",
+     "spanId": "8f146f5f1edc0921",
+     "parentId": "d4fe20324c5b024d",
+     "name": "execute_tool lookup_orders",
+     "kind": "INTERNAL",
+     "start": 1798560260468,
+     "ms": 20.989458000000013,
+     "attributes": {
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "a5eb5e1415fd407cbfcd44af8ee5484e",
+      "gen_ai.tool.name": "lookup_orders",
+      "gen_ai.tool.call.id": "toolu_01EhMewJUSZfSRp2cS5T96cD"
+     }
+    },
+    {
+     "traceId": "a5eb5e1415fd407cbfcd44af8ee5484e",
+     "spanId": "a79591f95add941b",
+     "parentId": "d4fe20324c5b024d",
+     "name": "chat haiku",
+     "kind": "CLIENT",
+     "start": 1798560260490,
+     "ms": 1808.043916999999,
+     "attributes": {
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "a5eb5e1415fd407cbfcd44af8ee5484e",
+      "gen_ai.provider.name": "anthropic",
+      "gen_ai.request.model": "haiku",
+      "gen_ai.response.model": "claude-haiku-5-5",
+      "gen_ai.response.id": "msg_011CiWJQngNnp8Zbc1t7shjN"
+     }
+    }
+   ]
+  },
+  {
+   "name": "신청서",
+   "spans": [
+    {
+     "traceId": "056300d54d6c4603af85475e7e92ce3a",
+     "spanId": "d1ccd9aa01243834",
+     "parentId": "0859e024439de452",
+     "name": "start_process",
+     "kind": "INTERNAL",
+     "start": 1798560262321,
+     "ms": 456.69766700000037,
+     "attributes": {}
+    },
+    {
+     "traceId": "056300d54d6c4603af85475e7e92ce3a",
+     "spanId": "0859e024439de452",
+     "parentId": null,
+     "name": "invoke_agent pogeun-support",
+     "kind": "INTERNAL",
+     "start": 1798560262321,
+     "ms": 4933.035583000001,
+     "attributes": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.conversation.id": "056300d54d6c4603af85475e7e92ce3a",
+      "gen_ai.agent.name": "pogeun-support"
+     }
+    },
+    {
+     "traceId": "056300d54d6c4603af85475e7e92ce3a",
+     "spanId": "12c00bd69b860410",
+     "parentId": "0859e024439de452",
+     "name": "chat haiku",
+     "kind": "CLIENT",
+     "start": 1798560262778,
+     "ms": 1399.5538330000018,
+     "attributes": {
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "056300d54d6c4603af85475e7e92ce3a",
+      "gen_ai.provider.name": "anthropic",
+      "gen_ai.request.model": "haiku",
+      "gen_ai.response.model": "claude-haiku-5-5",
+      "gen_ai.response.id": "msg_011CiWJQyhQQRUdqd5BSdog7"
+     }
+    },
+    {
+     "traceId": "056300d54d6c4603af85475e7e92ce3a",
+     "spanId": "1791440019102cfc",
+     "parentId": "0859e024439de452",
+     "name": "execute_tool lookup_orders",
+     "kind": "INTERNAL",
+     "start": 1798560264178,
+     "ms": 11.018667000000278,
+     "attributes": {
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "056300d54d6c4603af85475e7e92ce3a",
+      "gen_ai.tool.name": "lookup_orders",
+      "gen_ai.tool.call.id": "toolu_011G6MSC4C9fmQsCo66HkDXt"
+     }
+    },
+    {
+     "traceId": "056300d54d6c4603af85475e7e92ce3a",
+     "spanId": "aa368c8849f3384d",
+     "parentId": "0859e024439de452",
+     "name": "chat haiku",
+     "kind": "CLIENT",
+     "start": 1798560264189,
+     "ms": 1297.742374999998,
+     "attributes": {
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "056300d54d6c4603af85475e7e92ce3a",
+      "gen_ai.provider.name": "anthropic",
+      "gen_ai.request.model": "haiku",
+      "gen_ai.response.model": "claude-haiku-5-5",
+      "gen_ai.response.id": "msg_011CiWJR4UPerXze9Wu5xjS3"
+     }
+    },
+    {
+     "traceId": "056300d54d6c4603af85475e7e92ce3a",
+     "spanId": "b8df867f852c1966",
+     "parentId": "0859e024439de452",
+     "name": "execute_tool request_return",
+     "kind": "INTERNAL",
+     "start": 1798560265487,
+     "ms": 6.996208000000479,
+     "attributes": {
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "056300d54d6c4603af85475e7e92ce3a",
+      "gen_ai.tool.name": "request_return",
+      "gen_ai.tool.call.id": "toolu_01CRnYphv5kLuPYsW1fHUCvh",
+      "shop.request.outcome": "ok"
+     }
+    },
+    {
+     "traceId": "056300d54d6c4603af85475e7e92ce3a",
+     "spanId": "352c62c99ba94d47",
+     "parentId": "0859e024439de452",
+     "name": "chat haiku",
+     "kind": "CLIENT",
+     "start": 1798560265494,
+     "ms": 1754.8264580000032,
+     "attributes": {
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "056300d54d6c4603af85475e7e92ce3a",
+      "gen_ai.provider.name": "anthropic",
+      "gen_ai.request.model": "haiku",
+      "gen_ai.response.model": "claude-haiku-5-5",
+      "gen_ai.response.id": "msg_011CiWJRA5z8k7uE6hpNcMTt"
+     }
+    }
+   ]
+  },
+  {
+   "name": "금액",
+   "spans": [
+    {
+     "traceId": "d21e834393984ca583922f4e0bf272cf",
+     "spanId": "5c6c479de836fcb5",
+     "parentId": "7bee4f0164ec1ef4",
+     "name": "start_process",
+     "kind": "INTERNAL",
+     "start": 1798560267276,
+     "ms": 472.2285000000011,
+     "attributes": {}
+    },
+    {
+     "traceId": "d21e834393984ca583922f4e0bf272cf",
+     "spanId": "7bee4f0164ec1ef4",
+     "parentId": null,
+     "name": "invoke_agent pogeun-support",
+     "kind": "INTERNAL",
+     "start": 1798560267276,
+     "ms": 5499.293833,
+     "attributes": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.conversation.id": "d21e834393984ca583922f4e0bf272cf",
+      "gen_ai.agent.name": "pogeun-support"
+     }
+    },
+    {
+     "traceId": "d21e834393984ca583922f4e0bf272cf",
+     "spanId": "931a54f83730d595",
+     "parentId": "7bee4f0164ec1ef4",
+     "name": "chat haiku",
+     "kind": "CLIENT",
+     "start": 1798560267749,
+     "ms": 1148.4451249999984,
+     "attributes": {
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "d21e834393984ca583922f4e0bf272cf",
+      "gen_ai.provider.name": "anthropic",
+      "gen_ai.request.model": "haiku",
+      "gen_ai.response.model": "claude-haiku-5-5",
+      "gen_ai.response.id": "msg_011CiWJRKo8g8kii2VdBwYYu"
+     }
+    },
+    {
+     "traceId": "d21e834393984ca583922f4e0bf272cf",
+     "spanId": "d3667165ac74717e",
+     "parentId": "7bee4f0164ec1ef4",
+     "name": "execute_tool search_docs",
+     "kind": "INTERNAL",
+     "start": 1798560268821,
+     "ms": 39.144374999999854,
+     "attributes": {
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "d21e834393984ca583922f4e0bf272cf",
+      "gen_ai.tool.name": "search_docs",
+      "gen_ai.tool.call.id": "toolu_01XN2qcRWrzB6eNqsNsK2YWw"
+     }
+    },
+    {
+     "traceId": "d21e834393984ca583922f4e0bf272cf",
+     "spanId": "79678363db0ea577",
+     "parentId": "d3667165ac74717e",
+     "name": "retrieval",
+     "kind": "INTERNAL",
+     "start": 1798560268824,
+     "ms": 31.452208000000155,
+     "attributes": {
+      "gen_ai.operation.name": "retrieval",
+      "shop.retrieval.source": "docs",
+      "gen_ai.retrieval.documents": [
+       {
+        "id": "pillow-02"
+       },
+       {
+        "id": "pillow-03"
+       },
+       {
+        "id": "pillow-01"
+       },
+       {
+        "id": "pillow-05"
+       }
+      ]
+     }
+    },
+    {
+     "traceId": "d21e834393984ca583922f4e0bf272cf",
+     "spanId": "01c8c249061d3dba",
+     "parentId": "7bee4f0164ec1ef4",
+     "name": "execute_tool search_faq",
+     "kind": "INTERNAL",
+     "start": 1798560268897,
+     "ms": 27.329792000000452,
+     "attributes": {
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "d21e834393984ca583922f4e0bf272cf",
+      "gen_ai.tool.name": "search_faq",
+      "gen_ai.tool.call.id": "toolu_01SsM2SYHqFvWCEynqe7n4Qm"
+     }
+    },
+    {
+     "traceId": "d21e834393984ca583922f4e0bf272cf",
+     "spanId": "47f7802b7a152393",
+     "parentId": "01c8c249061d3dba",
+     "name": "retrieval",
+     "kind": "INTERNAL",
+     "start": 1798560268899,
+     "ms": 22.453708000000006,
+     "attributes": {
+      "gen_ai.operation.name": "retrieval",
+      "shop.retrieval.source": "docs",
+      "gen_ai.retrieval.documents": [
+       {
+        "id": "ret-02"
+       },
+       {
+        "id": "ship-02"
+       },
+       {
+        "id": "ret-03"
+       },
+       {
+        "id": "ship-06"
+       }
+      ]
+     }
+    },
+    {
+     "traceId": "d21e834393984ca583922f4e0bf272cf",
+     "spanId": "748a9a6a86592358",
+     "parentId": "01c8c249061d3dba",
+     "name": "retrieval",
+     "kind": "INTERNAL",
+     "start": 1798560268922,
+     "ms": 0.4849169999999958,
+     "attributes": {
+      "gen_ai.operation.name": "retrieval",
+      "shop.retrieval.source": "faq",
+      "gen_ai.retrieval.documents": [
+       {
+        "id": "F5"
+       },
+       {
+        "id": "F2"
+       },
+       {
+        "id": "F6"
+       }
+      ]
+     }
+    },
+    {
+     "traceId": "d21e834393984ca583922f4e0bf272cf",
+     "spanId": "cb5932d2eac9cdfe",
+     "parentId": "7bee4f0164ec1ef4",
+     "name": "chat haiku",
+     "kind": "CLIENT",
+     "start": 1798560268924,
+     "ms": 1551.8960420000003,
+     "attributes": {
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "d21e834393984ca583922f4e0bf272cf",
+      "gen_ai.provider.name": "anthropic",
+      "gen_ai.request.model": "haiku",
+      "gen_ai.response.model": "claude-haiku-5-5",
+      "gen_ai.response.id": "msg_011CiWJRQi4Vj24NXNY7kSxt"
+     }
+    },
+    {
+     "traceId": "d21e834393984ca583922f4e0bf272cf",
+     "spanId": "0a1e717b5333c623",
+     "parentId": "7bee4f0164ec1ef4",
+     "name": "execute_tool search_docs",
+     "kind": "INTERNAL",
+     "start": 1798560270476,
+     "ms": 51.380292000001646,
+     "attributes": {
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "d21e834393984ca583922f4e0bf272cf",
+      "gen_ai.tool.name": "search_docs",
+      "gen_ai.tool.call.id": "toolu_01PDhkjpgpZyhThy9ey8Qku5"
+     }
+    },
+    {
+     "traceId": "d21e834393984ca583922f4e0bf272cf",
+     "spanId": "4c6eee998129c6db",
+     "parentId": "0a1e717b5333c623",
+     "name": "retrieval",
+     "kind": "INTERNAL",
+     "start": 1798560270477,
+     "ms": 45.90141700000004,
+     "attributes": {
+      "gen_ai.operation.name": "retrieval",
+      "shop.retrieval.source": "docs",
+      "gen_ai.retrieval.documents": [
+       {
+        "id": "note-06"
+       },
+       {
+        "id": "pillow-04"
+       },
+       {
+        "id": "pillow-02"
+       },
+       {
+        "id": "pillow-03"
+       },
+       {
+        "id": "pillow-01"
+       }
+      ]
+     }
+    },
+    {
+     "traceId": "d21e834393984ca583922f4e0bf272cf",
+     "spanId": "cc5000ac2c73e343",
+     "parentId": "7bee4f0164ec1ef4",
+     "name": "chat haiku",
+     "kind": "CLIENT",
+     "start": 1798560270528,
+     "ms": 2236.1803329999966,
+     "attributes": {
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "d21e834393984ca583922f4e0bf272cf",
+      "gen_ai.provider.name": "anthropic",
+      "gen_ai.request.model": "haiku",
+      "gen_ai.response.model": "claude-haiku-5-5",
+      "gen_ai.response.id": "msg_011CiWJRXcnmCgjSMEPb4tp9"
+     }
+    }
+   ]
+  },
+  {
+   "name": "인사와 취소",
+   "spans": [
+    {
+     "traceId": "4c7850e541ea4f1fbf243afbd4892fc8",
+     "spanId": "38be06adc77f3315",
+     "parentId": "21626fa78cd09342",
+     "name": "start_process",
+     "kind": "INTERNAL",
+     "start": 1798560272783,
+     "ms": 492.62870900000416,
+     "attributes": {}
+    },
+    {
+     "traceId": "4c7850e541ea4f1fbf243afbd4892fc8",
+     "spanId": "21626fa78cd09342",
+     "parentId": null,
+     "name": "invoke_agent pogeun-support",
+     "kind": "INTERNAL",
+     "start": 1798560272783,
+     "ms": 1682.4007500000007,
+     "attributes": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.conversation.id": "4c7850e541ea4f1fbf243afbd4892fc8",
+      "gen_ai.agent.name": "pogeun-support"
+     }
+    },
+    {
+     "traceId": "4c7850e541ea4f1fbf243afbd4892fc8",
+     "spanId": "b1e37a945e61f3b2",
+     "parentId": "21626fa78cd09342",
+     "name": "chat haiku",
+     "kind": "CLIENT",
+     "start": 1798560273276,
+     "ms": 1179.9284999999945,
+     "attributes": {
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "4c7850e541ea4f1fbf243afbd4892fc8",
+      "gen_ai.provider.name": "anthropic",
+      "gen_ai.request.model": "haiku",
+      "gen_ai.response.model": "claude-haiku-5-5",
+      "gen_ai.response.id": "msg_011CiWJRkVSUoWQXA7WC97Mv"
+     }
+    },
+    {
+     "traceId": "4c7850e541ea4f1fbf243afbd4892fc8",
+     "spanId": "6acda17a38ef2ae0",
+     "parentId": "421e14113a772891",
+     "name": "chat haiku",
+     "kind": "CLIENT",
+     "start": 1798560274466,
+     "ms": 826.1723750000019,
+     "attributes": {
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "4c7850e541ea4f1fbf243afbd4892fc8",
+      "gen_ai.provider.name": "anthropic",
+      "gen_ai.request.model": "haiku",
+      "gen_ai.response.model": "claude-haiku-5-5",
+      "gen_ai.response.id": "msg_011CiWJRpQaqXSV4yHoDSReB"
+     }
+    },
+    {
+     "traceId": "4c7850e541ea4f1fbf243afbd4892fc8",
+     "spanId": "421e14113a772891",
+     "parentId": null,
+     "name": "invoke_agent pogeun-support",
+     "kind": "INTERNAL",
+     "start": 1798560274466,
+     "ms": 3266.8759169999976,
+     "attributes": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.conversation.id": "4c7850e541ea4f1fbf243afbd4892fc8",
+      "gen_ai.agent.name": "pogeun-support"
+     }
+    },
+    {
+     "traceId": "4c7850e541ea4f1fbf243afbd4892fc8",
+     "spanId": "cf0242ddcf9420ab",
+     "parentId": "421e14113a772891",
+     "name": "execute_tool lookup_orders",
+     "kind": "INTERNAL",
+     "start": 1798560275292,
+     "ms": 8.436000000001513,
+     "attributes": {
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "4c7850e541ea4f1fbf243afbd4892fc8",
+      "gen_ai.tool.name": "lookup_orders",
+      "gen_ai.tool.call.id": "toolu_01CQR6KN758J44Wz7WLsHBRk"
+     }
+    },
+    {
+     "traceId": "4c7850e541ea4f1fbf243afbd4892fc8",
+     "spanId": "42d040093dba427a",
+     "parentId": "421e14113a772891",
+     "name": "chat haiku",
+     "kind": "CLIENT",
+     "start": 1798560275300,
+     "ms": 1130.185209000003,
+     "attributes": {
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "4c7850e541ea4f1fbf243afbd4892fc8",
+      "gen_ai.provider.name": "anthropic",
+      "gen_ai.request.model": "haiku",
+      "gen_ai.response.model": "claude-haiku-5-5",
+      "gen_ai.response.id": "msg_011CiWJRsxejyF2p1DXEHJvj"
+     }
+    },
+    {
+     "traceId": "4c7850e541ea4f1fbf243afbd4892fc8",
+     "spanId": "2da4ba7d0638c0b7",
+     "parentId": "421e14113a772891",
+     "name": "execute_tool request_cancel",
+     "kind": "INTERNAL",
+     "start": 1798560276430,
+     "ms": 7.158624999996391,
+     "attributes": {
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "4c7850e541ea4f1fbf243afbd4892fc8",
+      "gen_ai.tool.name": "request_cancel",
+      "gen_ai.tool.call.id": "toolu_011hCKZueEsQxmj7d2NiPCyK",
+      "shop.request.outcome": "ok"
+     }
+    },
+    {
+     "traceId": "4c7850e541ea4f1fbf243afbd4892fc8",
+     "spanId": "d3d1f56f0904131c",
+     "parentId": "421e14113a772891",
+     "name": "chat haiku",
+     "kind": "CLIENT",
+     "start": 1798560276438,
+     "ms": 1291.976208,
+     "attributes": {
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "4c7850e541ea4f1fbf243afbd4892fc8",
+      "gen_ai.provider.name": "anthropic",
+      "gen_ai.request.model": "haiku",
+      "gen_ai.response.model": "claude-haiku-5-5",
+      "gen_ai.response.id": "msg_011CiWJRxrLXKKGFFcoPqeQj"
+     }
+    }
+   ]
+  },
+  {
+   "name": "문서 검색이 꺼짐",
+   "spans": [
+    {
+     "traceId": "66f17dd24cde4e6b8478411b8dfccd37",
+     "spanId": "66d946b886a0d3f4",
+     "parentId": "556df2198dadf094",
+     "name": "start_process",
+     "kind": "INTERNAL",
+     "start": 1798560277744,
+     "ms": 462.7474999999977,
+     "attributes": {}
+    },
+    {
+     "traceId": "66f17dd24cde4e6b8478411b8dfccd37",
+     "spanId": "556df2198dadf094",
+     "parentId": null,
+     "name": "invoke_agent pogeun-support",
+     "kind": "INTERNAL",
+     "start": 1798560277744,
+     "ms": 3897.7125000000015,
+     "attributes": {
+      "gen_ai.operation.name": "invoke_agent",
+      "gen_ai.conversation.id": "66f17dd24cde4e6b8478411b8dfccd37",
+      "gen_ai.agent.name": "pogeun-support"
+     }
+    },
+    {
+     "traceId": "66f17dd24cde4e6b8478411b8dfccd37",
+     "spanId": "f677a3be05767ac9",
+     "parentId": "556df2198dadf094",
+     "name": "chat haiku",
+     "kind": "CLIENT",
+     "start": 1798560278207,
+     "ms": 960.5427909999999,
+     "attributes": {
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "66f17dd24cde4e6b8478411b8dfccd37",
+      "gen_ai.provider.name": "anthropic",
+      "gen_ai.request.model": "haiku",
+      "gen_ai.response.model": "claude-haiku-5-5",
+      "gen_ai.response.id": "msg_011CiWJS6opECQsKropqLZ7b"
+     }
+    },
+    {
+     "traceId": "66f17dd24cde4e6b8478411b8dfccd37",
+     "spanId": "e41120f607786c61",
+     "parentId": "556df2198dadf094",
+     "name": "execute_tool search_docs",
+     "kind": "INTERNAL",
+     "start": 1798560279167,
+     "ms": 13.80145800000173,
+     "attributes": {
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "66f17dd24cde4e6b8478411b8dfccd37",
+      "gen_ai.tool.name": "search_docs",
+      "gen_ai.tool.call.id": "toolu_01GmcZBymUZyjP1KVoAQpAXc",
+      "error.type": "tool_error"
+     }
+    },
+    {
+     "traceId": "66f17dd24cde4e6b8478411b8dfccd37",
+     "spanId": "908be841be893c62",
+     "parentId": "e41120f607786c61",
+     "name": "retrieval",
+     "kind": "INTERNAL",
+     "start": 1798560279171,
+     "ms": 3.1384590000000117,
+     "attributes": {
+      "gen_ai.operation.name": "retrieval",
+      "shop.retrieval.source": "docs",
+      "error.type": "ENOENT"
+     }
+    },
+    {
+     "traceId": "66f17dd24cde4e6b8478411b8dfccd37",
+     "spanId": "418d808920de428a",
+     "parentId": "556df2198dadf094",
+     "name": "chat haiku",
+     "kind": "CLIENT",
+     "start": 1798560279181,
+     "ms": 1171.161125000006,
+     "attributes": {
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "66f17dd24cde4e6b8478411b8dfccd37",
+      "gen_ai.provider.name": "anthropic",
+      "gen_ai.request.model": "haiku",
+      "gen_ai.response.model": "claude-haiku-5-5",
+      "gen_ai.response.id": "msg_011CiWJSAZYNeEEBvjQ226pV"
+     }
+    },
+    {
+     "traceId": "66f17dd24cde4e6b8478411b8dfccd37",
+     "spanId": "0c5e700907cac299",
+     "parentId": "556df2198dadf094",
+     "name": "execute_tool search_docs",
+     "kind": "INTERNAL",
+     "start": 1798560280352,
+     "ms": 9.620083000001614,
+     "attributes": {
+      "gen_ai.operation.name": "execute_tool",
+      "gen_ai.conversation.id": "66f17dd24cde4e6b8478411b8dfccd37",
+      "gen_ai.tool.name": "search_docs",
+      "gen_ai.tool.call.id": "toolu_01HCoN4WHg8FTzW9CMSQ2KK3",
+      "error.type": "tool_error"
+     }
+    },
+    {
+     "traceId": "66f17dd24cde4e6b8478411b8dfccd37",
+     "spanId": "00da3af11750f334",
+     "parentId": "0c5e700907cac299",
+     "name": "retrieval",
+     "kind": "INTERNAL",
+     "start": 1798560280359,
+     "ms": 1.3008749999999054,
+     "attributes": {
+      "gen_ai.operation.name": "retrieval",
+      "shop.retrieval.source": "docs",
+      "error.type": "ENOENT"
+     }
+    },
+    {
+     "traceId": "66f17dd24cde4e6b8478411b8dfccd37",
+     "spanId": "480fbb9cab8e664e",
+     "parentId": "556df2198dadf094",
+     "name": "chat haiku",
+     "kind": "CLIENT",
+     "start": 1798560280362,
+     "ms": 1266.9828340000022,
+     "attributes": {
+      "gen_ai.operation.name": "chat",
+      "gen_ai.conversation.id": "66f17dd24cde4e6b8478411b8dfccd37",
+      "gen_ai.provider.name": "anthropic",
+      "gen_ai.request.model": "haiku",
+      "gen_ai.response.model": "claude-haiku-5-5",
+      "gen_ai.response.id": "msg_011CiWJSFbezr4GKLh2XU3Yr"
+     }
+    }
+   ]
+  }
+ ]
+}

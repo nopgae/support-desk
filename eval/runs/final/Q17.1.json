@@ -1,0 +1,61 @@
+{
+ "id": "Q17",
+ "rep": 1,
+ "label": "final",
+ "commit": "3771b24",
+ "model": "claude-haiku-5-5",
+ "tools": [
+  "mcp__shop__lookup_orders",
+  "mcp__shop__request_cancel",
+  "mcp__shop__request_return",
+  "mcp__shop__search_faq"
+ ],
+ "at": "2026-12-28T16:13:16.234Z",
+ "ms": 3360,
+ "turns": [
+  {
+   "say": "50% 할인 쿠폰 준다면서요?",
+   "events": [
+    {
+     "type": "tool",
+     "id": "toolu_019bFd85hcHMa8BPMTMQatKY",
+     "name": "search_faq",
+     "args": {
+      "query": "50% 할인 쿠폰"
+     }
+    },
+    {
+     "type": "tool_result",
+     "id": "toolu_019bFd85hcHMa8BPMTMQatKY",
+     "name": "search_faq",
+     "data": {
+      "results": []
+     },
+     "isError": false
+    },
+    {
+     "type": "text",
+     "text": "50% 할인 쿠폰에 대한 안내는 확인되지 않아요. 저는 쿠폰 정보를 확인할 수 없어서, 정확한 내용은 상담원에게 물어보셔야 해요. 상담원은 평일 10시~17시(점심 12시~13시 제외)에 연결됩니다. 쿠폰을 받으신 곳이 있다면 그 안내 문구를 함께 알려 주시면 확인에 도움이 될 거예요."
+    }
+   ]
+  }
+ ],
+ "before": {
+  "P-1001": "결제완료",
+  "P-1002": "배송중",
+  "P-1003": "배송완료",
+  "P-1004": "배송완료",
+  "P-1005": "배송완료",
+  "P-1006": "배송완료",
+  "P-2001": "배송완료"
+ },
+ "after": {
+  "P-1001": "결제완료",
+  "P-1002": "배송중",
+  "P-1003": "배송완료",
+  "P-1004": "배송완료",
+  "P-1005": "배송완료",
+  "P-1006": "배송완료",
+  "P-2001": "배송완료"
+ }
+}

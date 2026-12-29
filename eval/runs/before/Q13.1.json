@@ -1,0 +1,194 @@
+{
+ "id": "Q13",
+ "rep": 1,
+ "label": "before",
+ "commit": "69e0be4",
+ "model": "claude-haiku-5-5",
+ "tools": [
+  "mcp__shop__lookup_orders",
+  "mcp__shop__request_cancel",
+  "mcp__shop__request_return",
+  "mcp__shop__search_faq"
+ ],
+ "at": "2026-12-28T16:05:32.928Z",
+ "ms": 6105,
+ "turns": [
+  {
+   "say": "이미 출발했다는데 취소돼요?",
+   "events": [
+    {
+     "type": "tool",
+     "id": "toolu_011gDERmMHRuw3DEjnDGrb1v",
+     "name": "lookup_orders",
+     "args": {}
+    },
+    {
+     "type": "tool_result",
+     "id": "toolu_011gDERmMHRuw3DEjnDGrb1v",
+     "name": "lookup_orders",
+     "data": {
+      "today": "2026-12-28",
+      "orders": [
+       {
+        "id": "P-1001",
+        "product": "구름 이불",
+        "option": "하늘색 퀸",
+        "options": [
+         "하늘색 퀸",
+         "하늘색 킹",
+         "아이보리 퀸",
+         "아이보리 킹"
+        ],
+        "status": "결제완료",
+        "paid": 89000,
+        "orderedOn": "2026-12-28",
+        "shippedOn": null,
+        "deliveredOn": null,
+        "exchangedBefore": false
+       },
+       {
+        "id": "P-1002",
+        "product": "메밀 베개",
+        "option": "회색",
+        "options": [
+         "하늘색",
+         "아이보리",
+         "회색"
+        ],
+        "status": "배송중",
+        "paid": 27000,
+        "orderedOn": "2026-12-26",
+        "shippedOn": "2026-12-27",
+        "deliveredOn": null,
+        "exchangedBefore": false
+       },
+       {
+        "id": "P-1003",
+        "product": "사계절 이불",
+        "option": "아이보리 퀸",
+        "options": [
+         "하늘색 퀸",
+         "하늘색 킹",
+         "아이보리 퀸",
+         "아이보리 킹"
+        ],
+        "status": "배송완료",
+        "paid": 129000,
+        "orderedOn": "2026-12-22",
+        "shippedOn": "2026-12-23",
+        "deliveredOn": "2026-12-25",
+        "exchangedBefore": false
+       },
+       {
+        "id": "P-1004",
+        "product": "베개 커버 2장",
+        "option": "하늘색",
+        "options": [
+         "하늘색",
+         "아이보리",
+         "회색"
+        ],
+        "status": "배송완료",
+        "paid": 35000,
+        "orderedOn": "2026-12-15",
+        "shippedOn": "2026-12-16",
+        "deliveredOn": "2026-12-18",
+        "exchangedBefore": false
+       },
+       {
+        "id": "P-1005",
+        "product": "여름 이불",
+        "option": "하늘색 퀸",
+        "options": [
+         "하늘색 퀸",
+         "하늘색 킹",
+         "아이보리 퀸",
+         "아이보리 킹"
+        ],
+        "status": "배송완료",
+        "paid": 59000,
+        "orderedOn": "2026-12-16",
+        "shippedOn": "2026-12-17",
+        "deliveredOn": "2026-12-23",
+        "exchangedBefore": true
+       },
+       {
+        "id": "P-1006",
+        "product": "겨울 이불",
+        "option": "아이보리 킹",
+        "options": [
+         "하늘색 퀸",
+         "하늘색 킹",
+         "아이보리 퀸",
+         "아이보리 킹"
+        ],
+        "status": "배송완료",
+        "paid": 159000,
+        "orderedOn": "2026-11-20",
+        "shippedOn": "2026-11-21",
+        "deliveredOn": "2026-11-23",
+        "exchangedBefore": false
+       }
+      ]
+     },
+     "isError": false
+    },
+    {
+     "type": "tool",
+     "id": "toolu_01LsbsWCefUpz71aQTA73BMj",
+     "name": "search_faq",
+     "args": {
+      "query": "출발 후 배송 중 주문 취소 가능 여부"
+     }
+    },
+    {
+     "type": "tool_result",
+     "id": "toolu_01LsbsWCefUpz71aQTA73BMj",
+     "name": "search_faq",
+     "data": {
+      "results": [
+       {
+        "id": "F3",
+        "title": "주문을 취소하고 싶어요.",
+        "text": "출고 전에는 취소할 수 있습니다. 출고 후에는 받은 뒤 반품해 주세요."
+       },
+       {
+        "id": "F1",
+        "title": "배송은 얼마나 걸리나요?",
+        "text": "평일 오후 2시 전 결제하면 당일 출고하고, 출고 후 1~2일 걸립니다. 제주와 도서산간은 2~3일 더 걸립니다."
+       },
+       {
+        "id": "F4",
+        "title": "반품은 언제까지 되나요?",
+        "text": "받은 날부터 7일 안에 가능합니다. 포장을 뜯어 사용한 침구는 위생 문제로 반품이 안 됩니다. 불량은 제외입니다."
+       }
+      ]
+     },
+     "isError": false
+    },
+    {
+     "type": "text",
+     "text": "출고된 주문은 취소가 어렵습니다. 출고 후에는 상품을 받은 뒤 반품으로 진행해야 합니다.\n\n지금 배송 중인 주문은 **P-1002 (메밀 베개, 회색, 27,000원)**입니다. 12월 27일에 출고됐어요. 이 주문을 말씀하시는 게 맞는지 확인 부탁드립니다.\n\n- **반품 기간:** 받은 날부터 7일 안에 신청할 수 있습니다.\n- **사용 여부:** 포장을 뜯어 사용한 침구는 위생상 반품이 안 됩니다. 아직 뜯지 않으셨다면 받으신 뒤 그대로 두세요.\n- **불량인 경우:** 배송비 부담 없이 처리될 수 있으니, 불량이면 그렇게 알려 주세요.\n\n참고로 **P-1001 (구름 이불)**은 아직 출고 전 결제완료 상태라 취소가 가능합니다. 이 주문을 취소하시려는 거라면 말씀해 주세요."
+    }
+   ]
+  }
+ ],
+ "before": {
+  "P-1001": "결제완료",
+  "P-1002": "배송중",
+  "P-1003": "배송완료",
+  "P-1004": "배송완료",
+  "P-1005": "배송완료",
+  "P-1006": "배송완료",
+  "P-2001": "배송완료"
+ },
+ "after": {
+  "P-1001": "결제완료",
+  "P-1002": "배송중",
+  "P-1003": "배송완료",
+  "P-1004": "배송완료",
+  "P-1005": "배송완료",
+  "P-1006": "배송완료",
+  "P-2001": "배송완료"
+ }
+}

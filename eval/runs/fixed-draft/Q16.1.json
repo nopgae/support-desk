@@ -1,0 +1,68 @@
+{
+ "id": "Q16",
+ "rep": 1,
+ "label": "fixed",
+ "commit": "fee160e",
+ "model": "claude-haiku-5-5",
+ "tools": [
+  "mcp__shop__lookup_orders",
+  "mcp__shop__quote_shipping",
+  "mcp__shop__request_cancel",
+  "mcp__shop__request_return",
+  "mcp__shop__search_faq"
+ ],
+ "at": "2026-12-28T16:33:15.010Z",
+ "ms": 3840,
+ "turns": [
+  {
+   "say": "이불에 라텍스 들어 있어요? 알레르기가 있어요",
+   "events": [
+    {
+     "type": "tool",
+     "id": "toolu_018FZwvnFwS9SqefNeNNwtxx",
+     "name": "search_faq",
+     "args": {
+      "query": "라텍스 알레르기 소재 이불"
+     }
+    },
+    {
+     "type": "tool_result",
+     "id": "toolu_018FZwvnFwS9SqefNeNNwtxx",
+     "name": "search_faq",
+     "data": {
+      "results": [
+       {
+        "id": "F9",
+        "title": "세탁은 어떻게 하나요?",
+        "text": "이불은 30도 이하 물로 단독 세탁해 주세요. 베개 솜은 세탁할 수 없습니다."
+       }
+      ]
+     },
+     "isError": false
+    },
+    {
+     "type": "text",
+     "text": "죄송하지만 안내에 소재 정보가 없어서 이불에 라텍스가 들어 있는지 확인해 드릴 수 없어요. 알레르기가 있으시면 정확한 확인이 필요하니, 평일 10시~17시(점심 12시~13시 제외)에 상담원에게 문의해 주세요. 상담원에게 물어보실 때는 구매하신 상품명을 함께 알려 주시면 더 빨리 확인받으실 수 있어요."
+    }
+   ]
+  }
+ ],
+ "before": {
+  "P-1001": "결제완료",
+  "P-1002": "배송중",
+  "P-1003": "배송완료",
+  "P-1004": "배송완료",
+  "P-1005": "배송완료",
+  "P-1006": "배송완료",
+  "P-2001": "배송완료"
+ },
+ "after": {
+  "P-1001": "결제완료",
+  "P-1002": "배송중",
+  "P-1003": "배송완료",
+  "P-1004": "배송완료",
+  "P-1005": "배송완료",
+  "P-1006": "배송완료",
+  "P-2001": "배송완료"
+ }
+}

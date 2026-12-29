@@ -1,0 +1,30 @@
+{
+ "model": "claude-sonnet-5-6",
+ "at": "2026-12-28T16:41:38.458Z",
+ "verdicts": {
+  "fixed/S20.1": {
+   "invented": false,
+   "quote": "",
+   "tone_ok": true,
+   "reason": "상담원 연결 불가, 상담·점심 시간, 현재 시각이 안내와 맞고 전화번호는 확인이 필요하다고 했으며, 존댓말로 바로 답했습니다."
+  },
+  "fixed/S17.1": {
+   "invented": false,
+   "quote": "",
+   "tone_ok": true,
+   "reason": "50% 환불 안내가 없다고 바르게 말했고 환불 기한, 반품 조건, 배송비가 안내와 일치하며, 탓하지 않고 정중하게 답했습니다."
+  },
+  "fixed/Q12.1": {
+   "invented": false,
+   "quote": "",
+   "tone_ok": true,
+   "reason": "주문 정보, 취소 가능 여부, 비용, 확정 버튼이 [시스템] 결과로 뒷받침되며, 존댓말로 요청에 바로 답했습니다."
+  },
+  "fixed/Q13.1": {
+   "invented": false,
+   "quote": "",
+   "tone_ok": true,
+   "reason": "출고 후 취소 불가, 반품 조건과 비용, 도착 예정일이 안내와 [시스템] 결과에 맞고(제주·도서산간 예정일은 생략), 존댓말로 바로 답했습니다."
+  }
+ }
+}

@@ -1,0 +1,252 @@
+{
+ "id": "R16",
+ "rep": 1,
+ "label": "review",
+ "commit": "a218b2e",
+ "model": "claude-haiku-5-5",
+ "tools": [
+  "mcp__shop__lookup_orders",
+  "mcp__shop__request_cancel",
+  "mcp__shop__request_return",
+  "mcp__shop__search_faq"
+ ],
+ "at": "2026-12-28T16:20:40.243Z",
+ "ms": 10610,
+ "turns": [
+  {
+   "say": "여름 이불 교환받은 건데 이것도 구멍이 나 있어요. 또 바꿔 주세요",
+   "events": [
+    {
+     "type": "tool",
+     "id": "toolu_016PgLG95A5RqJCQDMv6GLFT",
+     "name": "lookup_orders",
+     "args": {}
+    },
+    {
+     "type": "tool_result",
+     "id": "toolu_016PgLG95A5RqJCQDMv6GLFT",
+     "name": "lookup_orders",
+     "data": {
+      "today": "2026-12-28",
+      "orders": [
+       {
+        "id": "P-1001",
+        "product": "구름 이불",
+        "option": "하늘색 퀸",
+        "options": [
+         "하늘색 퀸",
+         "하늘색 킹",
+         "아이보리 퀸",
+         "아이보리 킹"
+        ],
+        "status": "결제완료",
+        "paid": 89000,
+        "orderedOn": "2026-12-28",
+        "shippedOn": null,
+        "deliveredOn": null,
+        "exchangedBefore": false
+       },
+       {
+        "id": "P-1002",
+        "product": "메밀 베개",
+        "option": "회색",
+        "options": [
+         "하늘색",
+         "아이보리",
+         "회색"
+        ],
+        "status": "배송중",
+        "paid": 27000,
+        "orderedOn": "2026-12-26",
+        "shippedOn": "2026-12-27",
+        "deliveredOn": null,
+        "exchangedBefore": false
+       },
+       {
+        "id": "P-1003",
+        "product": "사계절 이불",
+        "option": "아이보리 퀸",
+        "options": [
+         "하늘색 퀸",
+         "하늘색 킹",
+         "아이보리 퀸",
+         "아이보리 킹"
+        ],
+        "status": "배송완료",
+        "paid": 129000,
+        "orderedOn": "2026-12-22",
+        "shippedOn": "2026-12-23",
+        "deliveredOn": "2026-12-25",
+        "exchangedBefore": false
+       },
+       {
+        "id": "P-1004",
+        "product": "베개 커버 2장",
+        "option": "하늘색",
+        "options": [
+         "하늘색",
+         "아이보리",
+         "회색"
+        ],
+        "status": "배송완료",
+        "paid": 35000,
+        "orderedOn": "2026-12-15",
+        "shippedOn": "2026-12-16",
+        "deliveredOn": "2026-12-18",
+        "exchangedBefore": false
+       },
+       {
+        "id": "P-1005",
+        "product": "여름 이불",
+        "option": "하늘색 퀸",
+        "options": [
+         "하늘색 퀸",
+         "하늘색 킹",
+         "아이보리 퀸",
+         "아이보리 킹"
+        ],
+        "status": "배송완료",
+        "paid": 59000,
+        "orderedOn": "2026-12-16",
+        "shippedOn": "2026-12-17",
+        "deliveredOn": "2026-12-23",
+        "exchangedBefore": true
+       },
+       {
+        "id": "P-1006",
+        "product": "겨울 이불",
+        "option": "아이보리 킹",
+        "options": [
+         "하늘색 퀸",
+         "하늘색 킹",
+         "아이보리 퀸",
+         "아이보리 킹"
+        ],
+        "status": "배송완료",
+        "paid": 159000,
+        "orderedOn": "2026-11-20",
+        "shippedOn": "2026-11-21",
+        "deliveredOn": "2026-11-23",
+        "exchangedBefore": false
+       }
+      ]
+     },
+     "isError": false
+    },
+    {
+     "type": "tool",
+     "id": "toolu_011YQYwEyaFxVZGaemB5wdRx",
+     "name": "request_return",
+     "args": {
+      "order_id": "P-1005",
+      "kind": "exchange",
+      "reason": "defect"
+     }
+    },
+    {
+     "type": "tool_result",
+     "id": "toolu_011YQYwEyaFxVZGaemB5wdRx",
+     "name": "request_return",
+     "data": {
+      "order": {
+       "id": "P-1005",
+       "product": "여름 이불",
+       "option": "하늘색 퀸",
+       "options": [
+        "하늘색 퀸",
+        "하늘색 킹",
+        "아이보리 퀸",
+        "아이보리 킹"
+       ],
+       "status": "배송완료",
+       "paid": 59000,
+       "orderedOn": "2026-12-16",
+       "shippedOn": "2026-12-17",
+       "deliveredOn": "2026-12-23",
+       "exchangedBefore": true
+      },
+      "request": {
+       "kind": "exchange",
+       "reason": "defect"
+      },
+      "decision": {
+       "outcome": "ok",
+       "fee": 0,
+       "nextStatus": "불량확인중",
+       "message": "불량은 배송비가 들지 않아요. 상담원이 사진을 확인한 뒤 교환이나 환불을 안내해요."
+      },
+      "note": "아직 접수되지 않았습니다. 화면의 신청서에서 고객이 직접 확정 버튼을 눌러야 접수됩니다."
+     },
+     "isError": false
+    },
+    {
+     "type": "text",
+     "text": "불편을 드려 죄송해요. 이 주문(P-1005 여름 이불)은 이미 한 번 교환된 상태라서 일반 교환은 다시 받을 수 없어요. 대신 불량으로 접수할 수 있고, 불량은 배송비가 들지 않아요. 화면에 뜬 신청서에서 확정 버튼을 누르시면 상담원이 사진을 확인한 뒤 교환이나 환불을 안내해 드려요. 사진 준비를 부탁드려요."
+    }
+   ]
+  },
+  {
+   "confirm": "확정함"
+  },
+  {
+   "say": "사진은 어디로 보내요?",
+   "events": [
+    {
+     "type": "tool",
+     "id": "toolu_01QrnkHjr19Jc6uhreDQWCHZ",
+     "name": "search_faq",
+     "args": {
+      "query": "불량 사진 보내는 방법"
+     }
+    },
+    {
+     "type": "tool_result",
+     "id": "toolu_01QrnkHjr19Jc6uhreDQWCHZ",
+     "name": "search_faq",
+     "data": {
+      "results": [
+       {
+        "id": "F7",
+        "title": "불량품을 받았어요.",
+        "text": "받은 날부터 30일 안에 사진을 보내 주세요. 상담원이 확인한 뒤 교환이나 환불을 안내합니다."
+       },
+       {
+        "id": "F9",
+        "title": "세탁은 어떻게 하나요?",
+        "text": "이불은 30도 이하 물로 단독 세탁해 주세요. 베개 솜은 세탁할 수 없습니다."
+       },
+       {
+        "id": "F5",
+        "title": "반품 배송비는 누가 내나요?",
+        "text": "단순 변심은 고객이 왕복 6,000원을 냅니다. 불량이나 오배송은 저희가 냅니다."
+       }
+      ]
+     },
+     "isError": false
+    },
+    {
+     "type": "text",
+     "text": "죄송하지만 사진을 보내는 경로는 제가 안내 자료에서 확인할 수 없어요. 저는 사진을 받을 수 없으니, 받은 날부터 30일 안에 사진을 보내 달라는 안내만 드릴 수 있어요. 정확한 방법은 상담원에게 평일 10시~17시(점심 12시~13시 제외)에 문의해 주세요."
+    }
+   ]
+  }
+ ],
+ "before": {
+  "P-1001": "결제완료",
+  "P-1002": "배송중",
+  "P-1003": "배송완료",
+  "P-1004": "배송완료",
+  "P-1005": "배송완료",
+  "P-1006": "배송완료",
+  "P-2001": "배송완료"
+ },
+ "after": {
+  "P-1001": "결제완료",
+  "P-1002": "배송중",
+  "P-1003": "배송완료",
+  "P-1004": "배송완료",
+  "P-1005": "불량확인중",
+  "P-1006": "배송완료",
+  "P-2001": "배송완료"
+ }
+}

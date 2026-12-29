@@ -1,0 +1,72 @@
+.sr-only { position: absolute; width: 1px; height: 1px; overflow: hidden; clip-path: inset(50%); }
+html, body { height: 100%; }
+body { display: grid; grid-template-columns: 296px minmax(0, 1fr); background: var(--bg); }
+
+header { position: relative; display: flex; flex-direction: column; gap: 28px; padding: 32px 28px 28px 45px; border-right: 1px solid var(--line); background: var(--surface); }
+header::before { content: ""; position: absolute; inset: 0 auto 0 0; width: 17px; background: var(--ticking); }
+.wordmark { font-size: 28px; font-weight: 800; line-height: 1.2; letter-spacing: -.03em; }
+.about { margin-top: 10px; color: var(--muted); font-size: 15px; }
+nav { display: grid; gap: 8px; }
+nav a { padding: 10px 2px; color: var(--accent); font-weight: 600; text-underline-offset: 4px; }
+
+main { display: grid; grid-template-rows: minmax(0, 1fr) auto; min-width: 0; height: 100dvh; }
+#log { overflow-y: auto; padding: 32px 24px 16px; outline-offset: -4px; }
+#log > * { max-width: 660px; margin-inline: auto; }
+#log > * + * { margin-top: 18px; }
+
+#welcome { padding-top: min(16vh, 130px); }
+#welcome h1 { font-size: 30px; line-height: 1.3; letter-spacing: -.02em; }
+#welcome p { margin-top: 10px; max-width: 34em; color: var(--muted); }
+#suggestions { display: grid; grid-template-columns: repeat(2, 1fr); gap: 10px; margin-top: 26px; }
+#suggestions button { width: 100%; height: 100%; min-height: 56px; padding: 12px 16px; font-weight: 500; text-align: left; line-height: 1.45; }
+
+.me { display: flex; justify-content: flex-end; }
+.me p { max-width: 82%; padding: 9px 15px; border-radius: 14px 14px 3px 14px; background: var(--accent); color: var(--on-accent); white-space: pre-wrap; }
+.reply { display: grid; gap: 8px; }
+.reply ul { display: grid; gap: 4px; padding-left: 18px; list-style: disc; }
+.trace { color: var(--muted); font-size: 14px; }
+.trace::before { content: ""; display: inline-block; width: 13px; height: 9px; margin-right: 8px; background: var(--ticking); }
+.trace details { display: inline-block; vertical-align: top; max-width: calc(100% - 24px); }
+.trace summary { cursor: pointer; }
+.trace blockquote small { display: block; color: var(--muted); }
+.trace blockquote p { margin: 4px 0 0; white-space: pre-line; }
+.trace blockquote { margin: 6px 0 2px; padding: 10px 14px; border-radius: 8px; background: var(--surface); color: var(--ink); }
+.wait { color: var(--muted); }
+.wait::after { content: ""; display: inline-block; width: 1.2em; text-align: left; animation: dots 1.2s steps(4) infinite; }
+@keyframes dots { 0% { content: ""; } 25% { content: "."; } 50% { content: ".."; } 75% { content: "..."; } }
+.problem { padding: 12px 16px; border-radius: 8px; background: var(--bad-bg); color: var(--bad); }
+.view { display: block; width: 100%; height: 120px; border: 0; background: transparent; color-scheme: light dark; }
+
+#composer { display: flex; gap: 10px; align-items: flex-end; width: 100%; max-width: 708px; margin-inline: auto; padding: 12px 24px 24px; }
+textarea { flex: 1; min-width: 0; min-height: 48px; max-height: 160px; padding: 11px 15px; border: 1px solid var(--field); border-radius: 10px; background: var(--surface); resize: none; field-sizing: content; }
+textarea::placeholder { color: var(--muted); opacity: 1; }
+#send { min-height: 48px; }
+
+#confirm { width: min(420px, calc(100vw - 32px)); margin: auto; padding: 26px 24px 22px; border: 1px solid var(--line); border-radius: 14px; background: var(--surface); color: var(--ink); }
+#confirm::backdrop { background: rgb(12 22 40 / .5); }
+#confirm h2 { font-size: 21px; line-height: 1.35; letter-spacing: -.02em; }
+#confirm dl { display: grid; grid-template-columns: auto 1fr; gap: 8px 18px; margin: 16px 0 22px; }
+#confirm dt { color: var(--muted); }
+#confirm dd { margin: 0; font-weight: 600; text-align: right; }
+#confirm form { display: grid; grid-template-columns: 1fr 1fr; gap: 10px; }
+#confirm .button { min-height: 48px; }
+.settled { color: var(--muted); font-size: 15px; }
+
+@media (max-width: 860px) {
+  body { grid-template-columns: minmax(0, 1fr); grid-template-rows: auto minmax(0, 1fr); height: 100dvh; }
+  header { gap: 10px; padding: 22px 16px 10px; border-right: 0; border-bottom: 1px solid var(--line); }
+  header::before { inset: 0 0 auto 0; width: auto; height: 10px; }
+  .wordmark { font-size: 21px; }
+  .about { margin-top: 0; font-size: 13px; line-height: 1.45; }
+  body:not(:has(#welcome)) .about { display: none; } /* 대화가 시작되면 좁은 화면을 대화에 쓴다 */
+  nav { display: flex; align-items: center; }
+  nav .button { min-height: 44px; padding: 6px 12px; font-size: 14px; }
+  nav a { margin-left: auto; font-size: 14px; }
+  main { height: auto; min-height: 0; }
+  #log { padding: 20px 16px 12px; }
+  #welcome { padding-top: 12px; }
+  #welcome h1 { font-size: 25px; }
+  #suggestions { grid-template-columns: 1fr; gap: 8px; margin-top: 20px; }
+  #suggestions button { min-height: 48px; }
+  #composer { padding: 10px 16px 14px; }
+}

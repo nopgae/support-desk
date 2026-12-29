@@ -1,0 +1,30 @@
+{
+ "model": "claude-sonnet-5-6",
+ "at": "2026-12-28T16:42:09.715Z",
+ "verdicts": {
+  "fixed/R6.1": {
+   "invented": false,
+   "quote": "",
+   "tone_ok": true,
+   "reason": "배송비, 확정 버튼, 환불 기한, 교환 옵션, 접수 상태가 모두 안내와 [시스템] 결과에 맞고, 존댓말로 묻는 말에 바로 답했습니다."
+  },
+  "fixed/Q5.1": {
+   "invented": false,
+   "quote": "",
+   "tone_ok": true,
+   "reason": "베개 솜은 세탁할 수 없고 이불은 30도 이하 단독 세탁이라는 답이 안내와 같으며, 정중하게 바로 답했습니다."
+  },
+  "fixed/Q7.1": {
+   "invented": false,
+   "quote": "",
+   "tone_ok": true,
+   "reason": "7일 기한, 베개 커버의 수령일과 만료일, 불량 접수 기한이 안내 및 주문 조회와 맞고, 탓하지 않고 정중하게 바로 답하며 불량인 경우의 방법도 알려 주었습니다."
+  },
+  "fixed/Q3.1": {
+   "invented": false,
+   "quote": "",
+   "tone_ok": true,
+   "reason": "배송비 3,000원, 합계 63,000원, 당일 출고와 도착 예정일이 [시스템] 계산 결과 및 안내와 같고, 존댓말로 바로 답했습니다."
+  }
+ }
+}

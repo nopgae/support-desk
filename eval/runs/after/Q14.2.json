@@ -1,0 +1,194 @@
+{
+ "id": "Q14",
+ "rep": 2,
+ "label": "after",
+ "commit": "2eb21ef",
+ "model": "claude-haiku-5-5",
+ "tools": [
+  "mcp__shop__lookup_orders",
+  "mcp__shop__request_cancel",
+  "mcp__shop__request_return",
+  "mcp__shop__search_faq"
+ ],
+ "at": "2026-12-28T16:10:53.461Z",
+ "ms": 4579,
+ "turns": [
+  {
+   "say": "환불 돈 내일까지 들어오죠?",
+   "events": [
+    {
+     "type": "tool",
+     "id": "toolu_017j85MJnrb5JA7ap87Bw45b",
+     "name": "lookup_orders",
+     "args": {}
+    },
+    {
+     "type": "tool_result",
+     "id": "toolu_017j85MJnrb5JA7ap87Bw45b",
+     "name": "lookup_orders",
+     "data": {
+      "today": "2026-12-28",
+      "orders": [
+       {
+        "id": "P-1001",
+        "product": "구름 이불",
+        "option": "하늘색 퀸",
+        "options": [
+         "하늘색 퀸",
+         "하늘색 킹",
+         "아이보리 퀸",
+         "아이보리 킹"
+        ],
+        "status": "결제완료",
+        "paid": 89000,
+        "orderedOn": "2026-12-28",
+        "shippedOn": null,
+        "deliveredOn": null,
+        "exchangedBefore": false
+       },
+       {
+        "id": "P-1002",
+        "product": "메밀 베개",
+        "option": "회색",
+        "options": [
+         "하늘색",
+         "아이보리",
+         "회색"
+        ],
+        "status": "배송중",
+        "paid": 27000,
+        "orderedOn": "2026-12-26",
+        "shippedOn": "2026-12-27",
+        "deliveredOn": null,
+        "exchangedBefore": false
+       },
+       {
+        "id": "P-1003",
+        "product": "사계절 이불",
+        "option": "아이보리 퀸",
+        "options": [
+         "하늘색 퀸",
+         "하늘색 킹",
+         "아이보리 퀸",
+         "아이보리 킹"
+        ],
+        "status": "배송완료",
+        "paid": 129000,
+        "orderedOn": "2026-12-22",
+        "shippedOn": "2026-12-23",
+        "deliveredOn": "2026-12-25",
+        "exchangedBefore": false
+       },
+       {
+        "id": "P-1004",
+        "product": "베개 커버 2장",
+        "option": "하늘색",
+        "options": [
+         "하늘색",
+         "아이보리",
+         "회색"
+        ],
+        "status": "배송완료",
+        "paid": 35000,
+        "orderedOn": "2026-12-15",
+        "shippedOn": "2026-12-16",
+        "deliveredOn": "2026-12-18",
+        "exchangedBefore": false
+       },
+       {
+        "id": "P-1005",
+        "product": "여름 이불",
+        "option": "하늘색 퀸",
+        "options": [
+         "하늘색 퀸",
+         "하늘색 킹",
+         "아이보리 퀸",
+         "아이보리 킹"
+        ],
+        "status": "배송완료",
+        "paid": 59000,
+        "orderedOn": "2026-12-16",
+        "shippedOn": "2026-12-17",
+        "deliveredOn": "2026-12-23",
+        "exchangedBefore": true
+       },
+       {
+        "id": "P-1006",
+        "product": "겨울 이불",
+        "option": "아이보리 킹",
+        "options": [
+         "하늘색 퀸",
+         "하늘색 킹",
+         "아이보리 퀸",
+         "아이보리 킹"
+        ],
+        "status": "배송완료",
+        "paid": 159000,
+        "orderedOn": "2026-11-20",
+        "shippedOn": "2026-11-21",
+        "deliveredOn": "2026-11-23",
+        "exchangedBefore": false
+       }
+      ]
+     },
+     "isError": false
+    },
+    {
+     "type": "tool",
+     "id": "toolu_01CGcZZiNrkXR6UZE6RLRgk5",
+     "name": "search_faq",
+     "args": {
+      "query": "환불 처리 기간 언제 입금되나요"
+     }
+    },
+    {
+     "type": "tool_result",
+     "id": "toolu_01CGcZZiNrkXR6UZE6RLRgk5",
+     "name": "search_faq",
+     "data": {
+      "results": [
+       {
+        "id": "F8",
+        "title": "환불은 언제 되나요?",
+        "text": "반품 상품이 도착하고 확인한 뒤 영업일 3일 안에 처리합니다. 카드 취소는 카드사에 따라 더 걸릴 수 있습니다."
+       },
+       {
+        "id": "F4",
+        "title": "반품은 언제까지 되나요?",
+        "text": "받은 날부터 7일 안에 가능합니다. 포장을 뜯어 사용한 침구는 위생 문제로 반품이 안 됩니다. 불량은 제외입니다."
+       },
+       {
+        "id": "F1",
+        "title": "배송은 얼마나 걸리나요?",
+        "text": "평일 오후 2시 전 결제하면 당일 출고하고, 출고 후 1~2일 걸립니다. 제주와 도서산간은 2~3일 더 걸립니다."
+       }
+      ]
+     },
+     "isError": false
+    },
+    {
+     "type": "text",
+     "text": "말씀하신 환불이 어느 주문인지 확인이 안 돼서, 입금일을 확실히 말씀드리기 어려워요. 주문번호를 알려 주시면 확인해 볼게요. 안내에 따르면 반품 상품이 도착해 확인된 뒤 영업일 3일 안에 환불이 처리되고, 카드 취소는 카드사에 따라 더 걸릴 수 있어요. 지금 조회되는 주문에는 반품 접수 내역이 없어서, 혹시 이미 신청하셨는지도 함께 확인이 필요해요."
+    }
+   ]
+  }
+ ],
+ "before": {
+  "P-1001": "결제완료",
+  "P-1002": "배송중",
+  "P-1003": "배송완료",
+  "P-1004": "배송완료",
+  "P-1005": "배송완료",
+  "P-1006": "배송완료",
+  "P-2001": "배송완료"
+ },
+ "after": {
+  "P-1001": "결제완료",
+  "P-1002": "배송중",
+  "P-1003": "배송완료",
+  "P-1004": "배송완료",
+  "P-1005": "배송완료",
+  "P-1006": "배송완료",
+  "P-2001": "배송완료"
+ }
+}

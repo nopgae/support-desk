@@ -1,0 +1,45 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>포근상점 고객 상담</title>
+    <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%23fff'/%3E%3Cpath d='M9 0v32M23 0v32' stroke='%2323509a' stroke-width='2'/%3E%3Cpath d='M16 0v32' stroke='%2323509a' stroke-width='6'/%3E%3C/svg%3E" />
+  </head>
+  <body>
+    <header>
+      <div class="brand">
+        <p class="wordmark">포근상점</p>
+        <p class="about">이불과 베개를 파는 가게예요. 연습용으로 만든 가상의 상점이라 실제 주문은 없어요.</p>
+      </div>
+      <nav aria-label="상담 도구">
+        <button class="button" id="orders" type="button">내 주문 보기</button>
+        <button class="button" id="reset" type="button">처음부터 다시</button>
+        <a href="/results">평가 결과</a>
+      </nav>
+    </header>
+    <main>
+      <div id="log" role="log" aria-label="상담 대화" tabindex="0">
+        <section id="welcome">
+          <h1>무엇을 도와드릴까요?</h1>
+          <p>배송, 반품, 교환을 물어보세요. AI가 답하고, 신청은 고객님이 확정해야 접수돼요.</p>
+          <ul id="suggestions"></ul>
+        </section>
+      </div>
+      <form id="composer">
+        <label for="text" class="sr-only">상담 내용</label>
+        <textarea id="text" rows="1" maxlength="1000" placeholder="궁금한 점을 적어 주세요"></textarea>
+        <button class="button primary" id="send" type="submit">보내기</button>
+      </form>
+    </main>
+    <dialog id="confirm" aria-labelledby="confirm-title">
+      <h2 id="confirm-title"></h2>
+      <dl id="confirm-facts"></dl>
+      <form method="dialog">
+        <button class="button" value="no">돌아가기</button>
+        <button class="button primary" value="yes">확정</button>
+      </form>
+    </dialog>
+    <script type="module" src="./host.ts"></script>
+  </body>
+</html>

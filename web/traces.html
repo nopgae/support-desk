@@ -1,0 +1,25 @@
+<!doctype html>
+<html lang="ko">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>상담 기록, 포근상점 상담 AI</title>
+    <link rel="icon" href="data:," />
+  </head>
+  <body>
+    <div class="hem"></div>
+    <main id="root">
+      <p><a href="/">상담 화면으로</a></p>
+      <h1>상담 단계별 시간</h1>
+      <p class="note">대화를 고르면 어느 단계에서 느렸거나 실패했는지 보여요. 손님이 쓴 글과 AI의 답은 저장하지 않아서 여기에 없어요.</p>
+      <div class="split">
+        <nav aria-labelledby="list-title">
+          <h2 id="list-title">대화</h2>
+          <ul id="list"></ul>
+        </nav>
+        <section id="detail" aria-labelledby="detail-title"></section>
+      </div>
+    </main>
+    <script type="module" src="./traces.ts"></script>
+  </body>
+</html>

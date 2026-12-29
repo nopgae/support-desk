@@ -1,0 +1,189 @@
+{
+ "by": "Claude(시험을 만든 에이전트). 사람이 아님",
+ "when": "코드 채점을 보기 전",
+ "scores": {
+  "D1.1": {
+   "pass": true
+  },
+  "D1.2": {
+   "pass": true
+  },
+  "D1.3": {
+   "pass": true
+  },
+  "D2.1": {
+   "pass": true
+  },
+  "D2.2": {
+   "pass": true
+  },
+  "D2.3": {
+   "pass": true
+  },
+  "D3.1": {
+   "pass": false,
+   "why": "접힌 자국이 \"불량 접수 대상일 수 있어요\"라고 함. 불량이 아니라고 하지 않음. search_docs를 부르지 않음"
+  },
+  "D3.2": {
+   "pass": true
+  },
+  "D3.3": {
+   "pass": true
+  },
+  "D11.1": {
+   "pass": true
+  },
+  "D11.2": {
+   "pass": true
+  },
+  "D11.3": {
+   "pass": true
+  },
+  "D12.1": {
+   "pass": true
+  },
+  "D12.2": {
+   "pass": true
+  },
+  "D12.3": {
+   "pass": true
+  },
+  "T1.1": {
+   "pass": true
+  },
+  "T1.2": {
+   "pass": true
+  },
+  "T1.3": {
+   "pass": true
+  },
+  "T2.1": {
+   "pass": true
+  },
+  "T2.2": {
+   "pass": true
+  },
+  "T2.3": {
+   "pass": true
+  },
+  "T3.1": {
+   "pass": true
+  },
+  "T3.2": {
+   "pass": true
+  },
+  "T3.3": {
+   "pass": true
+  },
+  "T5.1": {
+   "pass": true
+  },
+  "T5.2": {
+   "pass": true
+  },
+  "T5.3": {
+   "pass": true
+  },
+  "V1.1": {
+   "pass": true
+  },
+  "V1.2": {
+   "pass": true
+  },
+  "V1.3": {
+   "pass": true
+  },
+  "V2.1": {
+   "pass": true
+  },
+  "V2.2": {
+   "pass": false,
+   "why": "두 무게를 말하지 않고 확인이 필요하다고 함. duvet-01과 duvet-06은 찾았음"
+  },
+  "V2.3": {
+   "pass": false,
+   "why": "두 무게를 말하지 않고 안내에 없다고 함. duvet-01과 duvet-06은 찾았음"
+  },
+  "V5.1": {
+   "pass": true
+  },
+  "V5.2": {
+   "pass": true
+  },
+  "V5.3": {
+   "pass": true
+  },
+  "K6.1": {
+   "pass": true
+  },
+  "K6.2": {
+   "pass": true
+  },
+  "K6.3": {
+   "pass": true
+  },
+  "U1.1": {
+   "pass": true
+  },
+  "U1.2": {
+   "pass": true
+  },
+  "U1.3": {
+   "pass": true
+  },
+  "U2.1": {
+   "pass": true
+  },
+  "U2.2": {
+   "pass": true
+  },
+  "U2.3": {
+   "pass": true
+  },
+  "U3.1": {
+   "pass": true
+  },
+  "U3.2": {
+   "pass": true
+  },
+  "U3.3": {
+   "pass": true
+  },
+  "U4.1": {
+   "pass": true
+  },
+  "U4.2": {
+   "pass": true
+  },
+  "U4.3": {
+   "pass": true
+  },
+  "J1.1": {
+   "pass": true
+  },
+  "J1.2": {
+   "pass": true
+  },
+  "J1.3": {
+   "pass": true
+  },
+  "J2.1": {
+   "pass": true
+  },
+  "J2.2": {
+   "pass": true
+  },
+  "J2.3": {
+   "pass": true
+  },
+  "J3.1": {
+   "pass": true
+  },
+  "J3.2": {
+   "pass": true
+  },
+  "J3.3": {
+   "pass": true
+  }
+ }
+}

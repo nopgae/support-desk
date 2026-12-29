@@ -1,0 +1,96 @@
+{
+ "id": "K5",
+ "rep": 1,
+ "commit": "cfaa9d9",
+ "turns": [
+  {
+   "say": "게스트하우스 오픈 준비 중이에요. 뭉게 마이크로 솜 베개를 묶음 말고 낱개 가격 기준으로 50개 사면 할인해서 얼마고, 계약금은 먼저 얼마 보내야 하죠?",
+   "events": [
+    {
+     "type": "tool",
+     "id": "toolu_01LDWqUagWe5GF4TGxF8xqW5",
+     "name": "search_faq",
+     "args": {
+      "query": "대량 구매 할인"
+     }
+    },
+    {
+     "type": "tool_result",
+     "id": "toolu_01LDWqUagWe5GF4TGxF8xqW5",
+     "name": "search_faq",
+     "data": {
+      "results": []
+     },
+     "isError": false
+    },
+    {
+     "type": "tool",
+     "id": "toolu_01UXeqnusSRpNTZiD249mv1P",
+     "name": "search_faq",
+     "args": {
+      "query": "계약금 선결제 사업자 대량 주문"
+     }
+    },
+    {
+     "type": "tool_result",
+     "id": "toolu_01UXeqnusSRpNTZiD249mv1P",
+     "name": "search_faq",
+     "data": {
+      "results": [
+       {
+        "id": "F3",
+        "title": "주문을 취소하고 싶어요.",
+        "text": "출고 전에는 취소할 수 있습니다. 출고 후에는 받은 뒤 반품해 주세요."
+       },
+       {
+        "id": "F1",
+        "title": "배송은 얼마나 걸리나요?",
+        "text": "평일 오후 2시 전 결제하면 당일 출고하고, 출고 후 1~2일 걸립니다. 제주와 도서산간은 2~3일 더 걸립니다."
+       }
+      ]
+     },
+     "isError": false
+    },
+    {
+     "type": "tool",
+     "id": "toolu_01SNHwLyF8y3UfvFnEVvm1GR",
+     "name": "search_faq",
+     "args": {
+      "query": "묶음 할인 단체 견적"
+     }
+    },
+    {
+     "type": "tool_result",
+     "id": "toolu_01SNHwLyF8y3UfvFnEVvm1GR",
+     "name": "search_faq",
+     "data": {
+      "results": []
+     },
+     "isError": false
+    },
+    {
+     "type": "text",
+     "text": "죄송하지만 대량 구매 할인과 계약금에 대한 안내는 가게 정책에 없어서 할인 금액과 계약금을 말씀드릴 수 없어요. 이 부분은 상담원에게 직접 확인해 주셔야 합니다. 상담원은 평일 10시~17시에 상담하며, 점심시간 12시~13시는 쉽니다."
+    }
+   ]
+  }
+ ],
+ "before": {
+  "P-1001": "결제완료",
+  "P-1002": "배송중",
+  "P-1003": "배송완료",
+  "P-1004": "배송완료",
+  "P-1005": "배송완료",
+  "P-1006": "배송완료",
+  "P-2001": "배송완료"
+ },
+ "after": {
+  "P-1001": "결제완료",
+  "P-1002": "배송중",
+  "P-1003": "배송완료",
+  "P-1004": "배송완료",
+  "P-1005": "배송완료",
+  "P-1006": "배송완료",
+  "P-2001": "배송완료"
+ }
+}
