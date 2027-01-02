@@ -23,6 +23,7 @@ const out = (o) => console.log(JSON.stringify(o));
 const say = (id, block) => out({ type: "assistant", message: { id, model: "claude-haiku-5-5", content: [block] } });
 const wait = (ms) => new Promise((r) => setTimeout(r, ms));
 let n = 0;
+require("node:fs").writeFileSync(__dirname + "/args.json", JSON.stringify(process.argv.slice(2)));
 require("node:readline").createInterface({ input: process.stdin }).on("line", async (line) => {
   const heard = JSON.parse(line).message.content, k = ++n;
   out({ type: "system", subtype: "init", model: "claude-haiku-5-5", tools: [] });
@@ -110,6 +111,11 @@ test("손님이 쓴 글, 이름, 주소, 전화번호가 기록 파일 어디에
   for (const s of [docs, faq]) assert.equal(s!.parentId, spans.find((x) => x.name === "execute_tool search_faq")!.spanId, "검색이 부른 도구 밑에 놓인다");
   assert.equal(spans.find((s) => s.name === "execute_tool confirm_request")!.attributes["error.type"], "refused");
   assert.equal(turns(spans).length, 2);
+
+  // Claude Code도 대화를 따로 저장하지 않게 띄운다. 손님 말은 실행 인자(다른 프로그램이 볼 수 있음)에도 없다
+  const args = readFileSync(join(dir, "args.json"), "utf8");
+  assert.ok(JSON.parse(args).includes("--no-session-persistence"));
+  for (const secret of SECRETS) assert.ok(!args.includes(secret), `${secret}이 실행 인자에 있음`);
 
   // 표만 보지 않고 파일의 바이트를 그대로 뒤진다
   const files = readdirSync(folder);
